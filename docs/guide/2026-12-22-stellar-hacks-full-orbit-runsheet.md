@@ -4,10 +4,10 @@
 Stellar Hacks: Full Orbit | https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail | 2026-12-29 20:00 UTC (Dec 30 01:30 IST). Working product 30, innovation 25, market fit 25, code quality 20.
 
 ## Project repo
-Pipeline-created private repo: https://github.com/vicarious-stack/cursor-clinic . The hub renamed the original event-named repo at 20:27 UTC; last verified PRIVATE main is 9ecc36a415d5817fde2d3f55d1bbc4c9f23933cb (architecture, 21:09 UTC). The private preflight push is pending.
+Pipeline-created private repo: https://github.com/vicarious-stack/cursor-clinic . Latest confirmed remote: PRIVATE preflight main e139815be61336998e8584f2066c58e8904c625f independently audited and verified by the hub at 21:19 UTC, December 22. Later episode work remains private and local until the hub verifies a new push.
 
 ## Tollgate
-docs/tollgate/2026-12-22-tollgate.md: 0a and 0 CLEAR (matching pack and private brief); 1 CLEAR (architecture approved and canonical private push verified at 21:09 UTC); 2 stack CLEAR (fresh 21:14 UTC boot, five stack rows and row 9; routing row 18 degraded, not blocking). Local concierge preflight ledger awaits exact-tip audit and hub-only private push/verification before Task 1. 2.5 native BLOCKED if required (6, 8, 10); browser-only route conditional, row 20 deferred. 3 closing BLOCKED (unbound portal identity and unresolved public-history rights). Session-scoped capabilities are not permanent.
+docs/tollgate/2026-12-22-tollgate.md: 0a/0/1 CLEAR; Step 2 preflight CLEAR (PRIVATE preflight main e139815be61336998e8584f2066c58e8904c625f independently audited and verified by the hub at 21:19 UTC, December 22); current Step 2 boot read-only stack PASS, row 18 degraded (effective dispatch model not attested). Step 2.5 native unavailable if needed; headless recording has a separate gate. Step 3 closing BLOCKED on full-history publication rights and portal entrant identity.
 
 ## Goal
 Build one distinct, testable project inside the four-project queue. Locked contract: docs/autopilot/2026-12-22-campaign-contract.md.
@@ -17,15 +17,16 @@ One open pool. Developer tooling / operations hint, sponsor depth Stellar core. 
 
 ## Step status
 0a: done by pack reuse, docs/resources/2026-12-16-stellar-hacks-full-orbit/INDEX.md plus event/tracks/sponsor docs. Within 7 days of pack date. Original pack is preserved as supplied, not presented as fresh extraction. Platform live count is current in hub, pack counts historical.
-0: complete. The independently approved/re-audited brief was pushed and renamed privately on the exact hub-verified canonical tip; the framing report and architect kickoff were released. Step 1: all local artifacts and six mechanical checks complete; first independent pre-push audit found three deviations, all locally corrected; fresh exact-tip re-audit passed on 6a4d6e73. Hub verified canonical private main 9ecc36a415d5817fde2d3f55d1bbc4c9f23933cb at 21:09 UTC. Step 1 complete. Step 2 in progress: docs/gates/2026-12-22-gate-ledger.md prepared locally; exact-tip preflight audit and private push/verification required. Task 1 not dispatched; 0/9 build tasks. Steps 2.5 and 3 closing pending. No product or submission claimed.
+0: complete. The independently approved/re-audited brief was pushed and renamed privately on the exact hub-verified canonical tip; the framing report and architect kickoff were released. Step 1: all local artifacts and six mechanical checks complete; first independent pre-push audit found three deviations, all locally corrected; fresh exact-tip re-audit passed on 6a4d6e73. Hub verified canonical private main 9ecc36a415d5817fde2d3f55d1bbc4c9f23933cb at 21:09 UTC. Step 1 complete. Step 2 in progress: canonical preflight verified, 1/9 tasks locally committed with independent lead gate proof. Browser and live proof remain pending. No demo, public release or submission.
 
 ## Next action
-Push and verify the private preflight ledger, then dispatch ready Task 1 under the orchestrator. The three fixed read-only GETs and all tasks require no secrets. No submission or publication until separate gates.
+Continue Step 2: Task 2 (fixed archive bytes and schema). No public or portal operation.
 
 ## Open blockers
 DoraHacks login absent and no eligible entrant identity bound: no automatic form fill or submission. Full-history private material and unresolved third-party/public license rights must be cleared before any disclosure; no public release. No cloud native/extension access established, and none is needed for the build.
 
 ## Decisions
+- P1E4: existing independently audited preflight remote is canonical. No repeat concierge external action. Boot checked every dependency signature, all steps/files for a human gate, all nine flags false; no deploy, signer, fund, mainnet, credentials or private key. Native task isolation under lead doctrine; executors own implementation and test-first proof, lead assembles transport patches, proves in an independent checkout, scopes, reviews, then applies one patch at a time on main and repeats its gate. Do not mark Step 2 complete at this six-task handoff.
 No given repo and matching event pack → reuse Step 0a, start 0. Organizer: Stellar Hacks on behalf of SDF.
 ADAPTER-GAP: exact original kit zip replaces remote-linked checkout (user forbids mid-run mixing); hub moves GitHub operations through verified desktop Route A; same cloud host but isolated checkouts for workers. No user-level environment or secrets. Model routing unverified, recorded only as requested.
 KIT-SILENT: one open pool means no formal second track; hint is a build area only.
@@ -53,6 +54,8 @@ KIT-SILENT: one open pool means no formal second track; hint is a build area onl
 DoraHacks submission: no account identity bound. Use a verified eligible account manually; never infer from the GitHub login.
 
 ## Timing
+- P1E4 Task 1: 21:20:21–21:22:46 UTC (packet to lead-confirmed main gate), worker red 21:20:37 / green 21:21:09; includes worker, pinned dependency restore, dual lead verification and review. No task redispatch.
+- P1E4 start 21:19 UTC after private preflight receipt; boot finished 21:20:21 UTC. Exact preflight ancestry verified; no newer remote operations. Fresh stack probes, input/plan/DAG and model routing reviewed.
 
 - P1E3 preflight: 21:09–21:11 UTC boot/inventory; first audit found documentary deviations 21:13. Repeated ordered session proof 21:14:12–21:14:16; 21:15–21:16:46 UTC independent round-1 re-audit and final correction of current summaries/table. No product work performed. Hub handoff and post-push confirmation are separate.
 
@@ -275,3 +278,44 @@ Preflight correction round 2: authoritative 20-row matrix now separates fix hint
 Chronology qualification: first ledger committed at 724a9b4f (21:11:49 UTC); it already existed when the no-action concierge rerun began at 21:14:12 UTC. Orchestrator input/DAG and stack/routing follow that rerun inventory and classification, ending 21:14:16 UTC. Correction of the same existing ledger and authoritative records was committed at 836e5924 (21:14:37 UTC), *after* those probes. No product work began in between.
 
 - P1/build/preflight-audit2.md SHA256 fa81c01122982d49aa3346974b829fbb3a48e541c7a96fcf738a40deddf34288 (independent DEVIATIONS on 836e5924).
+
+### Step 2 P1E4 boot and build-loop receipts
+
+Kit ZIP SHA-256 078fe5210408eec74dc3e538accedeb1aca71a431106fc46a57fb4318461ddb8. Files reread in this episode (same pinned bytes):
+
+- b7c4db7ed2076b9d8cfd88803c926298cb6429aec07854a41fd93db3d58cfba3  README.md
+- 56b76d354963c7792e246a668f6002f5f534c352686f58730471c5508a27660a  references/roles.md
+- 5a37677d693187220dae5d1e85f11002572e54c135b026800250b12784c93521  references/conventions.md
+- 3bb0da2a5407724ea97a13122e53c2a9099f8d849dd1e14905c419da7392750d  references/repo-bootstrap.md
+- b8dfadd32572b7e5174c187064f9855304220f8813e62b71a38ca6c3028ea5ad  references/campaign-contract.md
+- fa98367a3acac5eae7fbdf3304482327a4b9161e15b10a085dd75d6524700f21  references/tollgate.md
+- 7dc8b2da37ddfbcf7cafc88a426d25470e27bc2ae3bb657a7d2a1c7517820a91  references/task-contract.md
+- 182a5ed58f12d4216972861461afb886c73da694365be65d30b6751e1522ff2c  references/model-routing.md
+- afd81ab910cd86e0d828ce565f8ded6c678a512f383fcf2682dddbaa71e5dee5  references/readme-schemas.md
+- 5a1fb952de6228aad9d3361e103845c23f641088cae0e699f048619534abdac0  guide/SKILL.md
+- 257b91f891ca7085d780b3f52d55c6f7d331315e40b0504c7b353ac55616f022  autopilot/SKILL.md
+- 33dfe6db6f4e847d347377847a4584bc7457a434f2401dfef3abdb7c2f5bbc83  orchestrator/SKILL.md
+- 2e659e3f400b082d2710186728d1c0f44270bc0c06e2f1ed3f2d4803ca9bd01d  executor/SKILL.md
+- 79329473572911321a792738c24549657e6131ccbc38c649288c99572dc21b53  gate-concierge/SKILL.md
+- cb45abb37fa81e9b1cab0ef3ab84f5d4a1061a498d1e2916f6160d594497c4f6  mastermind/SKILL.md
+- 4555d66c3100434ed68ae042ecce8c074973185ad5654fe4b9a8327eaaf9f6f1  demo-studio/SKILL.md
+- ca4b8ce8c3369aa37d77a37e672088254191e4002b17ae4a7638b55e749621dc  prompts/INVOKE_ORCHESTRATOR.md
+- f563fe1aada2ec28ec4f5fe56937b857e475659bfe9ae5d776506c05131e26cf  prompts/INVOKE_GATE_CONCIERGE.md
+- 144f3068a8b63ac4981688efad7ee77d6f10d2288da5bb0446f21c92a001679c  prompts/INVOKE_DEMO_STUDIO.md
+- 2d6b2e55134a9c8dd7a0c06597831635afdf1e7fb9930e3da9930e8d7121c090  references/faucets/README.md
+
+Stage headings verbatim from orchestrator/SKILL.md in source order:
+
+- ## What this is
+- ## Boot (before any task)
+- ## The build loop
+- ## When a task fails (you are the mastermind now)
+- ## Mid-build regeneration
+- ## When the build is green (the hand-off you owe the user)
+- ## Parallelism (optional)
+- ## What you do NOT need in this mode
+- ## Boundaries
+
+Boot: exact private main + manifest 9 tasks, 21 edges; signatures and content checks reviewed before scheduling. Stack raw outputs in P1/build/ep4/boot-stack.txt. The build loop is in progress. Other headings are conditional operational guidance; green handoff at 9/9 only. No demo, external source check or publication claim in this receipt.
+
+Task 1 DONE on main at d85139dcab20989896a223905e68e30e68848727. Requested plan tier fast/low; campaign dispatched gpt-6.2-astra/xhigh, effective resolution unavailable. Worker RESULT DONE, no question. Test-first nonzero → worker green → independent verifier → canonical main gate exit 0: PASS tooling. Declared-only Files and full diff reviewed; required signatures checked. Receipt prefix P1/build/ep4/task-1/; worker.patch SHA256 bfd176a1c17d7821d9c883e35c43a3f81ed2cdc58bc0e76bc750f3991e194324; canonical-gate.stdout SHA256 64414d4821aa360dd36a970ee06367bc59fcb9aa57a52f6d4b4e9d6c0992b040.
