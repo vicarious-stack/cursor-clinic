@@ -20,15 +20,16 @@ One open pool. Developer tooling / operations hint, sponsor depth Stellar core. 
 0: complete. The independently approved/re-audited brief was pushed and renamed privately on the exact hub-verified canonical tip; the framing report and architect kickoff were released. Step 1: all local artifacts and six mechanical checks complete; first independent pre-push audit found three deviations, all locally corrected; fresh exact-tip re-audit passed on 6a4d6e73. Hub verified canonical private main 9ecc36a415d5817fde2d3f55d1bbc4c9f23933cb at 21:09 UTC. Step 1 complete. Step 2: 9/9 exact planned commits on local main with per-task independent gate proof. Captured browser comparison and separate current in-app Testnet attempt verified; see P1E5. End-of-step conformance and private transport have separate receipts; do not infer a later remote push from this local candidate. No film, public release, licensing or submission.
 
 2: all nine tasks built, independent Step 2 audit PASS on the canonical private 48ad25ddd02a8b42067991b898d8d18c88672419.
-2.5: Stock local render complete and lead QC passed on the real cut. Independent WATCH / conformance audit and hub-only delivery gates remain separately pending.
+2.5: Local film and independent delegated WATCH passed for the same exact bytes. Stage 8, any anonymous URL, public rights and submission stay open. Review the separate independent conformance signature on the final candidate before private hub transport.
 
 ## Next action
-Step 2.5 local demo production on the verified app; Step 3 waits for honest URL, rights and identity.
+Step 2.5 hub-only handoff: verify exact private repo/identity, SHA and asset scope before any release upload. Do not claim an anonymous URL. Step 3 remains subject to distribution-rights and entrant gates.
 
 ## Open blockers
 DoraHacks login absent and no eligible entrant identity bound: no automatic form fill or submission. Full-history private material and unresolved third-party/public license rights must be cleared before any disclosure; no public release. No cloud native/extension access established, and none is needed for the build.
 
 ## Decisions
+- E6 WATCH: objective review permitted by field 9; no subjective audio listening was available to the producer. Signed independent watch receipt 19909f054cc50599bfc6827367358372c5c9cb0e90d58d6004a4a8df21b35e1c records separate observations. All 36 final AAC waveforms match the original sentence sources (minimum normalized correlation 0.9323, timings within 0.249 s of the external generated SRT). Independent final-movie PTS analysis matched all 36 burned caption starts within 0.029 s and ends within 0.047 s; the separate SRT offset is not an on-movie lip-sync finding. Sentence-level only, not word alignment. Full-size recommended for long IDs. Field 10 and §11 send the private release, if safe, through the hub; private-link auth cannot stand in for a logged-out public URL.
 - E6: Which listener? Use the unchanged real createClinicServer export on isolated 127.0.0.1:4186 so P2 can retain 4173. Same network namespace for the listener and the recorder: cross-command probe returned connection refused; co-located product probe returned 200 on all three routes, genuine live match in 3.406 s. No product edits. Source: contract fields 3/5/8/14.
 - E6: No native/wallet/portal/upload session. Headless browser recording on Dot cloud; local free full Kokoro model/af_heart, compose, captions, music off; approximately three minutes because event video optional and no duration specified. Doc §11 requires upload handoff to the identity-verified hub only; personal computer, external account access and public distribution outside lead scope. A private release cannot resolve the public submission URL.
 - E6 routing: exact contract model requested in pre-dispatch harmless one-distinct-model probe; returned PONG then UNVERIFIED from the resolver when asked for effective identity/effort. Campaign pin accepted as a request, not asserted as telemetry (row 18 DEGRADED).
@@ -67,6 +68,7 @@ KIT-SILENT: one open pool means no formal second track; hint is a build area onl
 DoraHacks submission: no account identity bound. Use a verified eligible account manually; never infer from the GitHub login.
 
 ## Timing
+- E6 22:16:52 UTC sealed WATCH candidate; 2026-12-22T22:21:45Z independent WATCH verdict accepted on unchanged 9,081,476 bytes, complete privacy/scope checks and local upload handoff prepared. Await independent exact-candidate §0g conformance verdict; no direct upload.
 - E6: stock produce 22:05:37–22:15:08 UTC, exit 0 / 571 s. Browser+voice 193.9 s; measured 180.0/180.0 before record; record 188.1 s with raw finalize 3.4 s; compose 129.4 s; finish 36 s; QC frame extraction 13.1 s. No failed take / page errors / blocked scenes. 2026-12-22T22:16:51Z full-stream validation, eight end states, all 24 QC frames and offline transcription reviewed; awaiting independent delegated watch. Initial extra QC utility expected a byte-for-byte 30/1 average: stock nominal is exactly 30/1, container average fraction differs slightly at concat; independently checked both. Decoder scratch ASR PyAV incompatibility resolved by decoding actual AAC to PCM with FFmpeg. These were independent-check utility fixes, not retakes or changes to the media.
 - E6: independent whole call-sheet approval at 22:04:17 UTC, signed receipt d96d6c8aeb7da45fb9925bf46f6ceded43cf7056a830ccbec7bc0fa351634d38. Only then initialized recording project with stock kit, installed exact browser deps and generated the plan. 2026-12-22T22:05:36Z seven-row preflight / row 20 passed; starting measured real-browser production.
 - E6 21:58 UTC handoff; by 22:00 verified private tip/bundle, extracted original kit, re-read controls and ran headless-stack card before scripting. 22:00–22:02 local dependency freshness, cursor proof on alternate loopback and Stage 1 script/estimate. Model/tools provisioned only; no production, take or narration before sign-off. Original 22:54:15 UTC hard stop unchanged.
@@ -464,3 +466,57 @@ Source batons: committed brief, approved written design, event criteria 30/25/25
 E6 Stage 1 ✓ exact docs/demo/2026-12-22-demo-script.md / independently approved script SHA e2ffe520857702ecbcf6dd8707cf3199be1a0c38f9bb08abde947092ba4cc5b9, tip a4f9351172276d0b76cdd9af0e1053919e83a679. Stage 2 enter: demo/plan.json generated directly from the approved script and demo/record.mjs contains only actual actions, assertions and standard kit cards. No application code changed. Stage 3 native consent N/A as per demo-studio §3; headless browser only.
 
 E6 Stage 2 ✓ produce exit 0, demo/build/timing.json (private ignored); 7/7 preflight after row 20 PASS; full-model voice before the take; eight screenshots, report and final cut reviewed jointly. Stage 3 ✓ real continuous headless raw take; eight take-1 assertions, no native/wallet scenes under §3; no faked results. Stage 4 ✓ 36 full Kokoro af_heart sentence clips and 36 burned/SRT cues, no music. Stage 5 ✓ stock compose/finish; 1920×1080 H.264/AAC. Stage 6 ✓ script §6, full decode and signed local QC; render SHA 2e1ee75cc524c4a76e9639be8b09798541606a02ce5a344ab1b6982efaa5c6e2 (9081476 bytes). Direct listening not supported; explicit limits and objectively decoded narration retained for WATCH. No Stage 7 or Stage 8 verdict implied.
+
+E6 Stage 7 ✓: independent delegated frame/audio WATCH, exact media 2e1ee75cc524c4a76e9639be8b09798541606a02ce5a344ab1b6982efaa5c6e2 and signed receipt 19909f054cc50599bfc6827367358372c5c9cb0e90d58d6004a4a8df21b35e1c; not an entrant or account approval. Stage 8 → pending at the hub-only GH boundary (§8/§11), no release, logged-out check, draft URL or submission claimed. Guide verification split explicitly: script committed, private file actually rendered, no secrets in captured frames or new artifacts; authorized upload and logged-out URL **unresolved**, so no full Step 2.5 completion. Fresh private account remains a per-operation test. No authentication storageState, .env, burner or wallet profile was created; cleanup vacuous. No changes to actual app code or fixture; no fabricated interactions, release, user listening or ownership.
+
+Additional executed recorder/reference file receipts (original kit, not a new product license):
+
+```text
+281f85e26db6910f3f1f63a239d3cd65c4493c95bb1451813f463c1806e8f3f3  LICENSE
+72380798af61d6131287b0dd3c8dc5345535df641002fece3a02d7ef109c5f8e  references/vendor/real-demo-video/LICENSE
+40faa5d93a507a27c314e31bc08ee5794a8bd0c077d3968fa89a861434885db8  references/vendor/real-demo-video/SKILL.md
+0e35df463338782adc4aa39eaebd9154fa0b66f4dab1db47629225d40c9d0275  references/vendor/real-demo-video/UPSTREAM.md
+f0387b44088bb08c7e13b18cae485134414b6515b1f96cd3b7d365bc7cc79b0b  references/vendor/real-demo-video/references/review.md
+5801d2204c69e55945eb904d64be139614232f339e6c04f9e5dafcc92c98fe34  references/vendor/real-demo-video/references/recording.md
+d006fa3e5b2ca2669b7615f11b1482f665309ca5dc1beccdb3d2a5fa97adf280  demo-studio/recorder/init.mjs
+3e506c2ee99747aa66cacbb8b64b39e8c6a0def8b96c4f2c480f5c278927a5b6  demo-studio/recorder/package.json
+e9699e3d1242cac93928cffcfd3e3ea36d28372a37eac67208caeddf16791847  demo-studio/recorder/plan_from_script.py
+fd44a5b335a2354a543d58cacf480c2aca95e9e280e6eaf2b36354e69b3968cd  demo-studio/recorder/produce.mjs
+17005a1a8ed04f633ec57ef531d4deecb35d051d52e186bddecc613b25384d9d  demo-studio/recorder/run.mjs
+72879feebca9e7ba90aa789c4689afbd890253cee87b59d5e5cc740952613484  demo-studio/recorder/browser.mjs
+78f64012516f614976fbf2bd73634375d5a3e4b70d6e605282c7058e0a2a71ac  demo-studio/recorder/capture.mjs
+8d01ac5a9486df11c2f00b41ba89e2dde8b50443114221cb2c5507d7f0840848  demo-studio/recorder/cards.mjs
+fc4fa3a2ea2919f909406332273f969af3eb5ffad62fa537c61bdca145a2ed69  demo-studio/recorder/machine.mjs
+ad4a64e0d280c82a9b7bed4190103854d3ae5e2628f8b109a20ce8d26c5740ef  demo-studio/recorder/compose.py
+373487f2f30f2a0e104a8864854708a81a567a72430a7625ece2f4d38e852aab  demo-studio/recorder/finish.py
+2faa3aa7675ede2da2e9458c9c580de99eadad064ff6e68937d3d200a8be9aa6  demo-studio/recorder/qc_frames.py
+44251492b2dc2b285b4b2929bbff47f2626102c377766aa66d0c4bcc41f75d3b  demo-studio/recorder/voice_fetch.py
+f87b89dcfda2b9ddd71ffbb0d63a0efcdc1d8e154ea01385dca4e01da6ba4183  demo-studio/recorder/voice_kokoro_onnx.py
+d9f2ab1b2351fd856b6a67f2aceefa3f50982d7db4a802b3fcc36213482939f4  demo-studio/recorder/voice_models.json
+```
+
+The following existing copyright notice is reproduced only for kit-authored recorder components copied by its scaffolder. It does not choose or grant a license for Cursor Clinic or its private history. The vendored upstream recorder notice is retained separately at the end of demo/record.mjs.
+
+```text
+MIT License
+
+Copyright (c) 2026 0xJaadu
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```

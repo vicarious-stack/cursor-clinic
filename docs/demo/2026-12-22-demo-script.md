@@ -159,3 +159,4 @@ Export: 1080p h264, exports/demo-final.mp4. Mechanics: references/demo-stack.md.
 | 2026-12-22T22:16:51Z | assembled | demo lead; kit compose and burned caption track |
 | 2026-12-22T22:16:51Z | finished (I=-14.7) | demo lead; verified −0.7 dBTP AAC |
 | 2026-12-22T22:16:51Z | QC passed [residuals: dense rows best at full size; no subjective listening, offline decoded-speech review] | demo lead; 24 final frames + eight end states; independent watch pending |
+| 2026-12-22T22:21:45Z | delegated-review passed | independent_watch; exact final MP4 SHA-256 2e1ee75cc524c4a76e9639be8b09798541606a02ce5a344ab1b6982efaa5c6e2; signed private receipt 19909f054cc50599bfc6827367358372c5c9cb0e90d58d6004a4a8df21b35e1c |
