@@ -7,7 +7,7 @@ Stellar Hacks: Full Orbit | https://dorahacks.io/hackathon/stellar-hacks-full-or
 Pipeline-created private repo: https://github.com/vicarious-stack/cursor-clinic . Hub fast-forwarded the originally event-named repo, renamed it and verified remote main 0482089c4122aa81a5a829b0f3425199fff2ab8f and PRIVATE visibility on 2026-12-22 at 20:27 UTC.
 
 ## Tollgate
-docs/tollgate/2026-12-22-tollgate.md: 0 clear after canonical push; 1 stage inputs pending; 2 pending stack rows; 2.5 native blocked/20 deferred; 3 submission blocked. Session-scoped checks must be renewed.
+docs/tollgate/2026-12-22-tollgate.md: 0 clear after canonical push; 1 preflight rows 1–4 pass (20:28 recheck); 2 pending reviewed manifest and stack rows; 2.5 native blocked/20 deferred; 3 submission blocked. Session-scoped checks must be renewed.
 
 ## Goal
 Build one distinct, testable project inside the four-project queue. Locked contract: docs/autopilot/2026-12-22-campaign-contract.md.
@@ -20,7 +20,7 @@ One open pool. Developer tooling / operations hint, sponsor depth Stellar core. 
 0: complete. The independently approved/re-audited brief was pushed and renamed privately on the exact hub-verified canonical tip; the framing report and architect kickoff were released. Step 1: in progress; Steps 2, 2.5 and 3: pending. No product or submission claimed.
 
 ## Next action
-Architect: obtain design and written-spec approvals, then prepare plans, manifest and the checked handoff. The current event portal login remains unavailable.
+Architect: correct and independently re-review the first plan; only then generate and validate the manifest, write the submission draft and stack requirements, and audit the baton before requesting a hub push. The current event portal login remains unavailable.
 
 ## Open blockers
 DoraHacks login absent at intake. No automatic submission; later manual account/eligible entry required. No cloud native/extension access established.
@@ -36,6 +36,11 @@ KIT-SILENT: one open pool means no formal second track; hint is a build area onl
 - Approver: independently checked the actual committed brief against locked fields 1,3–6,12,14, criteria, and source scope before conformance review. Question: exactly two must-haves? Answer: 2–3 under idea-forge Step 4, so the third provenance/labeling must-have is valid.
 - ADAPTER-GAP: lead resumed from exact kit and latest supplied boot bundle after runtime reset; independent workers reviewed then producer returned the brief by patch. Hosted leaf routing unresolved (inherit); the harness has shared cloud storage but stages use separate scratch checkouts. Neither producer nor lead pushed. The relative rules shorthand in the historical dispatch remains preserved. The separately identified corrected kickoff confirms the full rules URL already used by the supplied brief and judge field; it is not a replacement historical record.
 - Calendar fit (guide review after confirmed local baton): dated event deadline 2026-12-29 20:00 UTC is more than 6 days away; P1 hard deadline is unchanged 2026-12-22 22:54:15 UTC. One local read-only page, two saved positions, single comparison and recording, no financial/deployment/sign-in dependencies to build locally, are proportionate to roughly 2 h 30 min remaining. Publishing / submission are distinct; blocked DoraHacks identity remains parked. Do not alter the brief or claim that public access or recording is already green.
+
+- Step 1: Full autonomy, qualified independent approval of the stated design, then of the exact committed spec. No eligibility determination or portal write; use the retained source projection only within the fixed ledger/size/version. User-supplied event resources, earlier source reads and the pre-existing source transaction are not implementation proof. Closed-ledger source data has not been attributed to this project.
+- ADAPTER-GAP (LEAD §§1,13, architect Stages 2–4): the requested strong routing is pinned in each dispatch; the platform exposes inheritance and high-effort settings, not a verifiable effective model ID at runtime. No substitution is falsely claimed. One isolated worker at a time. The lead applies scoped worker patches on main; only the hub performs GitHub operations. Kernel checkout is not part of the build-system zip; use the architect’s six equivalent mechanical checks.
+- Statically rendered form controls with one comparison action, two direct exact string-ID paths, one conditioned read-only source refresh: no daemon, checkpoint storage, wallet, signing, deployment, or paid host. Cold source GET >3 seconds supported an individually approved 12-second end-to-end limit for the optional explicit live action only. Exact captured behavior unaffected; use live only when the entire group matches, never infer app success from prior source reads.
+- ADAPTER-GAP: system Chromium wrapper failed and the default headless CDN returned 403. Probe-only temporary npm install at exact pinned versions (playwright-core@1.56.1, @sparticuz/chromium@141.0.0) and independent native-control click confirmed feasible Linux QA with a unique TMPDIR and browser version check. Actual product evidence remains due. No SDK is added only for marketing, no project-created on-chain transaction asserted. Repo-only ignore / dependency caches are not state that can be assumed after worker rotation.
 
 ## Parked
 DoraHacks submission: no account identity bound. Use a verified eligible account manually; never infer from the GitHub login.
@@ -55,6 +60,12 @@ DoraHacks submission: no account identity bound. Use a verified eligible account
 
 - 20:22–20:25 UTC: initial independent pre-push audit. Four literal/receipt deviations returned: omitted fixed parenthetical, relative rules URL in original dispatch, SDK/runtime paraphrase, and implicit retry/resume timing gap.
 - 2026-12-22 20:25:40 UTC: fixed all four in rework round 1; exact template and brief gates re-run. No idea or scope changes. Supplemental approval of the corrected brief passed; separate conformance re-audit pending.
+
+- 20:28–20:32 UTC: ingested exact locked contract/brief/pack/kickoff, desk-checked event scope and original captured ledger. Feasibility probes: local TypeScript toolchain via pinned npm (clean scoped cache), blocked initial Chromium route and working pinned alternative; each is tool evidence, not app evidence.
+- 20:32–20:33 UTC: independent design sections A–F approved, 582663855d0b6aead9157fd76412ec05b1b82a3c108ee40f48a6305c69334000. 20:34–20:35: cold source timing exposed a 3 s budget risk; produced and independently approved the optional live-only 12 s amendment, 525530343fccea460b5074329c35e1353d749a2cace532ddf5cf7eb97eaf65cb. Repo spec was not committed before these approvals.
+- 20:35–20:37 UTC: committed spec (5694152e; blob 265bc07a7638d12395224e4f12c5af2258c07f77), checked file scope, and obtained independent written spec APPROVE, ff9649c8e0a4b71aa411227d88cdcd254a701af58256ddf7d426eafee2444901, before planning.
+- 20:37–20:47 UTC: decomposed into one implementation plan with nine stateless tasks and a scoped README task. Checked shell syntax, projected code in a virtual TS compiler, byte-exact fixture, and README fence behavior; no product artifacts or runtime pass claims. Initial plan fcc65b37, blob 3a56253b3d43bfe03641babe7b2d09c53809165f.
+- 20:47–20:49 UTC: independent task-contract §4 plan review (bfea83040a1355db4d49b51e9d8f08f7976ea5fe0cab8ab289d03afd04863fdf). Issues Found: two missing clean-checkout dependency restores; three actual browser screenshots would be lost on task-worktree disposal. In Stage 4 return to the plan producer for bounded fix round 1. No manifest authored on the unapproved plan.
 
 ## Kit read receipts
 Kit zip SHA-256: 078fe5210408eec74dc3e538accedeb1aca71a431106fc46a57fb4318461ddb8.
@@ -101,4 +112,39 @@ External campaign handoff evidence receipts (hub storage, not additional project
 - [x] Step 3.5 — Framing pass (before writing the brief)
   - Output: cold-reader round 1, judge-panel objections and handled/residual weaknesses.
 - [x] Step 4 — Commit to one brief and hand off to the architect
-  - Output: local brief commit and exact kickoff; hub push/rename verification pending; not yet a passed step.
+  - Output: local brief commit and exact kickoff; hub subsequently verified push and rename at private main 0482089c4122aa81a5a829b0f3425199fff2ab8f, closing Step 0. See the dated Timing receipt.
+
+### Step 1 kit read receipts (exact immutable kit; repeated after context recovery)
+
+- b7c4db7ed2076b9d8cfd88803c926298cb6429aec07854a41fd93db3d58cfba3  README.md
+- 56b76d354963c7792e246a668f6002f5f534c352686f58730471c5508a27660a  references/roles.md
+- 5a37677d693187220dae5d1e85f11002572e54c135b026800250b12784c93521  references/conventions.md
+- 3bb0da2a5407724ea97a13122e53c2a9099f8d849dd1e14905c419da7392750d  references/repo-bootstrap.md
+- b8dfadd32572b7e5174c187064f9855304220f8813e62b71a38ca6c3028ea5ad  references/campaign-contract.md
+- fa98367a3acac5eae7fbdf3304482327a4b9161e15b10a085dd75d6524700f21  references/tollgate.md
+- 5a1fb952de6228aad9d3361e103845c23f641088cae0e699f048619534abdac0  guide/SKILL.md
+- 257b91f891ca7085d780b3f52d55c6f7d331315e40b0504c7b353ac55616f022  autopilot/SKILL.md
+- f9caaab61ff7701d46202233454090eee1bf535b835b1a7f86e4e55a29fb93ff  architect/SKILL.md
+- c9ac2b5cd47b17331ec7cc210cd84d046ba18d8cf184103a9b38040415b32da9  prompts/INVOKE_ARCHITECT.md
+- 7dc8b2da37ddfbcf7cafc88a426d25470e27bc2ae3bb657a7d2a1c7517820a91  references/task-contract.md
+- 421e8f05c625e96e508a6456ee6c726d7e1831623836f0eaf4471a6d52226955  references/pipeline-fallback.md
+- afd81ab910cd86e0d828ce565f8ded6c678a512f383fcf2682dddbaa71e5dee5  references/readme-schemas.md
+- 182a5ed58f12d4216972861461afb886c73da694365be65d30b6751e1522ff2c  references/model-routing.md
+- 3f43d69e86427ee17b90e5c24cc5ef756443bd1f0993dd3a1354868f1a23a1cc  references/vendor/superpowers/UPSTREAM.md
+- bba47904a7f6bbee3bf8a107ebbe84e65d392be683bbb898ded736b29e415f90  references/vendor/superpowers/brainstorming/SKILL.md
+- 4fd4627d2c02367879c0307d7249270bed633317ff9be82e926a6d57bf5d331b  references/vendor/superpowers/writing-plans/SKILL.md
+- 6fce2aa83c63715697e9dd86050c820716100b91efbd9f12bab8477ecc060256  references/vendor/superpowers/writing-plans/plan-document-reviewer-prompt.md
+- 33dfe6db6f4e847d347377847a4584bc7457a434f2401dfef3abdb7c2f5bbc83  orchestrator/SKILL.md
+- ca4b8ce8c3369aa37d77a37e672088254191e4002b17ae4a7638b55e749621dc  prompts/INVOKE_ORCHESTRATOR.md
+- f563fe1aada2ec28ec4f5fe56937b857e475659bfe9ae5d776506c05131e26cf  prompts/INVOKE_GATE_CONCIERGE.md
+- 12cb5ed58aef41b8da6fbb505547c71ca3f5658c83b66ca6e556c936308b3189  references/vendor/superpowers/brainstorming/spec-document-reviewer-prompt.md
+
+### Verbatim ordered headings for Step 1
+- [x] Stage 1 — Ingest
+  - Canonical, approved brief, attached matching source pack and campaign contract loaded. Direct bundle SHA and GitHub proof are separate; earlier GitHub receipt verified at project boot.
+- [x] Stage 2 — Brainstorm into a spec
+  - Independent design sections A–F and later optional-only limit approved. Sole spec: docs/superpowers/specs/2026-12-22-cursor-clinic-design.md. Exact committed blob approved separately before planning.
+- [x] Stage 3 — Decompose into plans
+  - One complete nine-task plan: docs/superpowers/plans/2026-12-22-cursor-clinic.md. One subsystem. The late README task resolves template R1, v1, and the exact event overlay “How to run”.
+- [ ] Stage 4 — Review and hand off
+  - Initial plan reviewer required corrections. Do not dispatch product work until the reviewed plan's manifest, submission draft, tollgate rows, conformance audit and hub-verified push complete.
