@@ -4,7 +4,7 @@
 Stellar Hacks: Full Orbit | https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail | 2026-12-29 20:00 UTC (Dec 30 01:30 IST). Working product 30, innovation 25, market fit 25, code quality 20.
 
 ## Project repo
-Private https://github.com/vicarious-stack/cursor-clinic . Last verified remote: 432d9c29edaa8124a3ed522a71bc8268b6d0e24e, 21:42 UTC (P1/build/ep4/HUB.md). E5 build is local until an identity-bound hub push and separate remote SHA/privacy verification.
+Private https://github.com/vicarious-stack/cursor-clinic . P1E6: canonical app main 48ad25ddd02a8b42067991b898d8d18c88672419 verified by the hub at 21:58 UTC. Earlier remote: 432d9c29edaa8124a3ed522a71bc8268b6d0e24e, 21:42 UTC (P1/build/ep4/HUB.md). E5 build is local until an identity-bound hub push and separate remote SHA/privacy verification.
 
 ## Tollgate
 docs/tollgate/2026-12-22-tollgate.md: 0a/0/1 CLEAR; Step 2 preflight CLEAR (PRIVATE preflight main e139815be61336998e8584f2066c58e8904c625f independently audited and verified by the hub at 21:19 UTC, December 22); current Step 2 boot read-only stack PASS, row 18 degraded (effective dispatch model not attested). Step 2.5 native unavailable if needed; headless recording has a separate gate. Step 3 closing BLOCKED on full-history publication rights and portal entrant identity.
@@ -19,13 +19,19 @@ One open pool. Developer tooling / operations hint, sponsor depth Stellar core. 
 0a: done by pack reuse, docs/resources/2026-12-16-stellar-hacks-full-orbit/INDEX.md plus event/tracks/sponsor docs. Within 7 days of pack date. Original pack is preserved as supplied, not presented as fresh extraction. Platform live count is current in hub, pack counts historical.
 0: complete. The independently approved/re-audited brief was pushed and renamed privately on the exact hub-verified canonical tip; the framing report and architect kickoff were released. Step 1: all local artifacts and six mechanical checks complete; first independent pre-push audit found three deviations, all locally corrected; fresh exact-tip re-audit passed on 6a4d6e73. Hub verified canonical private main 9ecc36a415d5817fde2d3f55d1bbc4c9f23933cb at 21:09 UTC. Step 1 complete. Step 2: 9/9 exact planned commits on local main with per-task independent gate proof. Captured browser comparison and separate current in-app Testnet attempt verified; see P1E5. End-of-step conformance and private transport have separate receipts; do not infer a later remote push from this local candidate. No film, public release, licensing or submission.
 
+2: all nine tasks built, independent Step 2 audit PASS on the canonical private 48ad25ddd02a8b42067991b898d8d18c88672419.
+2.5: fresh E6 boot cleared; Stage 1 is submitted for separate script/storyboard review, no recording started.
+
 ## Next action
-Exact-tip independent end-of-build audit and, only on PASS, hub verification and private fast-forward. After verified private push, separate Step 2.5 demo-studio session for script/storyboard review, recording, final QC and an explicitly scoped private release handoff; then Step 3 gates. Publication and portal identity remain blocked.
+Step 2.5 local demo production on the verified app; Step 3 waits for honest URL, rights and identity.
 
 ## Open blockers
 DoraHacks login absent and no eligible entrant identity bound: no automatic form fill or submission. Full-history private material and unresolved third-party/public license rights must be cleared before any disclosure; no public release. No cloud native/extension access established, and none is needed for the build.
 
 ## Decisions
+- E6: Which listener? Use the unchanged real createClinicServer export on isolated 127.0.0.1:4186 so P2 can retain 4173. Same network namespace for the listener and the recorder: cross-command probe returned connection refused; co-located product probe returned 200 on all three routes, genuine live match in 3.406 s. No product edits. Source: contract fields 3/5/8/14.
+- E6: No native/wallet/portal/upload session. Headless browser recording on Dot cloud; local free full Kokoro model/af_heart, compose, captions, music off; approximately three minutes because event video optional and no duration specified. Doc §11 requires upload handoff to the identity-verified hub only; personal computer, external account access and public distribution outside lead scope. A private release cannot resolve the public submission URL.
+- E6 routing: exact contract model requested in pre-dispatch harmless one-distinct-model probe; returned PONG then UNVERIFIED from the resolver when asked for effective identity/effort. Campaign pin accepted as a request, not asserted as telemetry (row 18 DEGRADED).
 - E5 audit correction D1: the first nine-task candidate did pass every functional check, but the general packaging helper did not enforce literal equality for README, and lead’s full README diff review followed its provisional transport import. Do not call that import the final substantive review and do not backdate it. Fresh correction F1 staged the original worker patch from the literal pre-T9 input bundle, left it uncommitted and verified the signed-off, unchanged README bytes, gate, full diff, links and placeholders before explicitly accepting them. No product or architectural change. See P1/build/ep5/fix1/.
 - E5 source distinction: desktop/mobile browser acceptance uses captured Testnet responses and a simulated stop. Explicit live verification is a separate real app request. LIVE: all three verified public Testnet responses matched the fixed sample (3032 ms). This is not a production incident or an app-generated transfer.
 - Official narrow PNG shows part of the initial table and the comparison heading, not both results at once. The pinned-browser acceptance tests verify stacking/no horizontal overflow; the supplemental real 360px check deliberately scrolls to each first result and confirms it is visible. Keep all named deferred README assets untouched until their authorized closing pass.
@@ -61,6 +67,7 @@ KIT-SILENT: one open pool means no formal second track; hint is a build area onl
 DoraHacks submission: no account identity bound. Use a verified eligible account manually; never infer from the GitHub login.
 
 ## Timing
+- E6 21:58 UTC handoff; by 22:00 verified private tip/bundle, extracted original kit, re-read controls and ran headless-stack card before scripting. 22:00–22:02 local dependency freshness, cursor proof on alternate loopback and Stage 1 script/estimate. Model/tools provisioned only; no production, take or narration before sign-off. Original 22:54:15 UTC hard stop unchanged.
 - E5 21:49:48 UTC initial candidate; independent audit reproduced T6/7/8/9 (including 15/15, Chromium 141.0.7390.0, actual LIVE 2567 ms) and flagged D1 at ~21:52 UTC. 21:52:26 staged original T9 on standalone pre-T9 main, exact gate passed, complete prospective diff/literal checked; 2026-12-22T21:52:40Z substantive reacceptance before this runsheet-only corrective commit. Original T9 timestamp below denotes provisional transport acceptance only. No product change, missed gate timing not silently rewritten. New independent exact-tip review required.
 
 - P1E5 start ~21:43 UTC after private hub receipt, fresh stack and no-op routing probe complete at 21:44:35 UTC before task dispatch.
@@ -418,3 +425,36 @@ Initial candidate bf42d89e19de686c46c47cddce418146b5d56268 was not accepted for 
 - P1/build/ep5/fix1/checks-end SHA256 d067f41b445063ea1682ec3fca1d61b601d6d7a10de107b633b797c672722dce
 - P1/build/ep5/fix1/accepted-utc SHA256 f10b8516d4ad34c531a966488006ba9f8527e6e5c7c7d9bab63bca9ef7f2c605
 - P1/build/ep5/fix1/lead-acceptance.txt SHA256 dcf4f5ef6e8a6b9d0aff65391f7196d7fb0f3435c176f491efbb8ccb26f70327
+
+### P1E6 immutable kit receipts and exact stage headings
+
+Kit ZIP 078fe5210408eec74dc3e538accedeb1aca71a431106fc46a57fb4318461ddb8; unmodified external kit with its own recorder vendor and overrides. §0b read receipt (sha256, relative path):
+
+```text
+b7c4db7ed2076b9d8cfd88803c926298cb6429aec07854a41fd93db3d58cfba3  README.md
+5a1fb952de6228aad9d3361e103845c23f641088cae0e699f048619534abdac0  guide/SKILL.md
+257b91f891ca7085d780b3f52d55c6f7d331315e40b0504c7b353ac55616f022  autopilot/SKILL.md
+56b76d354963c7792e246a668f6002f5f534c352686f58730471c5508a27660a  references/roles.md
+5a37677d693187220dae5d1e85f11002572e54c135b026800250b12784c93521  references/conventions.md
+3bb0da2a5407724ea97a13122e53c2a9099f8d849dd1e14905c419da7392750d  references/repo-bootstrap.md
+b8dfadd32572b7e5174c187064f9855304220f8813e62b71a38ca6c3028ea5ad  references/campaign-contract.md
+fa98367a3acac5eae7fbdf3304482327a4b9161e15b10a085dd75d6524700f21  references/tollgate.md
+182a5ed58f12d4216972861461afb886c73da694365be65d30b6751e1522ff2c  references/model-routing.md
+2fb33e9c2c8ff094c64a130f7247ba8a58ac88666e52c694d2cab2d7e344de96  references/demo-stack.md
+b105bb6e7862197c239d2375e0f7383a1ead77e84c2d65d1fe4d439293a7dad7  references/music-kit.md
+85a0a5496d916ea1730b92208d6aeaa435f56aacb115b30bca207c31245cdaf9  references/demo-script-schema.md
+4555d66c3100434ed68ae042ecce8c074973185ad5654fe4b9a8327eaaf9f6f1  demo-studio/SKILL.md
+144f3068a8b63ac4981688efad7ee77d6f10d2288da5bb0446f21c92a001679c  prompts/INVOKE_DEMO_STUDIO.md
+```
+
+### 1. Script (committed, user-approved before any recording)
+### 2. `produce`: the voice, the take and the cut in one job, reviewed together
+### 3. Capture (browser scenes are the Stage 2 take; consented foreground only for native/wallet)
+### 4. Narration + captions
+### 5. Assembly
+### 6. QC loop
+### 7. Watch (hard human gate in interactive mode; contract-delegable in autopilot — never skipped silently)
+### 8. Upload (a separate consent)
+
+
+Source batons: committed brief, approved written design, event criteria 30/25/25/20, submission draft, locked contract, campaign runsheet, single tollgate/ledger, build receipt and next-demo-boot. Full-loop proof uses the real eight-row example. Stage 1 script and storyboard: docs/demo/2026-12-22-demo-script.md §§0–5,7–8; length estimate 180.0/180 s. Pending independent approval; no capture or speech occurred. Exact filled kickoff is retained privately with the local episode controls.
