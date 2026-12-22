@@ -4,7 +4,7 @@
 Stellar Hacks: Full Orbit | https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail | 2026-12-29 20:00 UTC (Dec 30 01:30 IST). Working product 30, innovation 25, market fit 25, code quality 20.
 
 ## Project repo
-Pipeline-created new private repo, owner vicarious-stack via hub; name and remote receipt pending, not user-provided.
+Pipeline-created private repo: https://github.com/vicarious-stack/stellar-hacks-full-orbit-2026 . Hub verified remote main 091455457def1f4a01335c08dcd8ad0fb5fc8dd3.
 
 ## Tollgate
 docs/tollgate/2026-12-22-tollgate.md: 0 clear after canonical push; 1 stage inputs pending; 2 pending stack rows; 2.5 native blocked/20 deferred; 3 submission blocked. Session-scoped checks must be renewed.
@@ -17,10 +17,10 @@ One open pool. Developer tooling / operations hint, sponsor depth Stellar core. 
 
 ## Step status
 0a: done by pack reuse, docs/resources/2026-12-16-stellar-hacks-full-orbit/INDEX.md plus event/tracks/sponsor docs. Within 7 days of pack date. Original pack is preserved as supplied, not presented as fresh extraction. Platform live count is current in hub, pack counts historical.
-0: pending canonical push; isolated producer and independent review still required. 1, 2, 2.5, 3: pending. Requested gpt-6.2-astra xhigh; resolved model not independently verifiable.
+0: in progress; private canonical bootstrap push confirmed, producer and independent review required. 1, 2, 2.5, 3: pending. Requested gpt-6.2-astra xhigh; resolved model not independently verifiable.
 
 ## Next action
-Hub: confirm private bootstrap create/push. Lead: dispatch idea-forge only after that receipt.
+Lead: dispatch fresh idea-forge producer on bootstrap plus tollgate, then obtain independent review and audit.
 
 ## Open blockers
 DoraHacks login absent at intake. No automatic submission; later manual account/eligible entry required. No cloud native/extension access established.
