@@ -46,14 +46,14 @@ The pack publishes points out of 100. Working product: S2–S3 and the live chec
 
 | id | title | seconds | visual (route/action/window) | narration cue | driver | wallet verbs | gate assertion | retakes | take |
 |---|---|---|---|---|---|---|---|---|---|
-| S0 | The restart question | 9 | showCard title: Cursor Clinic / Which operation comes back? | S0 “Your integration reader…” | recorder | N/A | Title and question visible. | 1 |  |
-| S1 | A reader stops after row three | 22 | Real / header: source badge; glide to the stop statement and scroll to the marked row. | S1 “Imagine explaining a…” | recorder | N/A | Captured Testnet responses; eight initial rows and Simulated stop after row 3 are present. | 3 |  |
-| S2 | One row separates the two saves | 24 | Scroll back to the two saved-position cards; glide from older to last-completed, then point at Resume both without invoking it. | S2 “A cursor is…” | recorder | N/A | Both exact saved positions visible in .cursors and Resume both ready. | 3 |  |
-| S3 | Resume both: the two answers | 28 | Click Resume both in the real form. Hold the result summary and both top rows, then glide to the two first operation IDs. | S3 “Choose Resume both…” | recorder | N/A | Captured badge; older first 27441228953956353, Repeated · row 3; last-completed first 27441228953956354, Starts at row 4. | 3 |  |
-| S4 | A shared transaction is not a shared operation | 23 | Stay in the first branch rows. Trace both source-transaction links and the two status labels. No external navigation. | S4 “These two rows…” | recorder | N/A | The two first links have equal transaction hrefs; different exact operation IDs and labels remain visible. | 3 |  |
-| S5 | Check what came from Horizon | 25 | Point at the three real comparison source requests, then scroll through the last returned rows to Try live Testnet. | S5 “How could a…” | recorder | N/A | Three distinct official Testnet source URLs; Try live Testnet and the exercise limits visible. | 3 |  |
-| S6 | Ask Testnet again | 35 | Click Try live Testnet. Accept and inspect only the real resulting page. Show the returned provenance and exact comparison; glide over request labels. | S6 “Try live Testnet…” | recorder | N/A | Actual live request action; provenance must be Live Testnet responses or correctly labelled full captured fallback with reason. No injected responses. | 3 |  |
-| S7 | The question to take back to your reader | 14 | showCard outro: private project repo QR; fixed-sample exercise, not a delivery guarantee. | S7 “Ask which operation…” | recorder | N/A | Private repository URL and explicit private / limits line visible; no claim of entrant identity or eligibility. | 1 |  |
+| S0 | The restart question | 9 | showCard title: Cursor Clinic / Which operation comes back? | S0 “Your integration reader…” | recorder | N/A | Title and question visible. | 1 | 1 |
+| S1 | A reader stops after row three | 22 | Real / header: source badge; glide to the stop statement and scroll to the marked row. | S1 “Imagine explaining a…” | recorder | N/A | Captured Testnet responses; eight initial rows and Simulated stop after row 3 are present. | 3 | 1 |
+| S2 | One row separates the two saves | 24 | Scroll back to the two saved-position cards; glide from older to last-completed, then point at Resume both without invoking it. | S2 “A cursor is…” | recorder | N/A | Both exact saved positions visible in .cursors and Resume both ready. | 3 | 1 |
+| S3 | Resume both: the two answers | 28 | Click Resume both in the real form. Hold the result summary and both top rows, then glide to the two first operation IDs. | S3 “Choose Resume both…” | recorder | N/A | Captured badge; older first 27441228953956353, Repeated · row 3; last-completed first 27441228953956354, Starts at row 4. | 3 | 1 |
+| S4 | A shared transaction is not a shared operation | 23 | Stay in the first branch rows. Trace both source-transaction links and the two status labels. No external navigation. | S4 “These two rows…” | recorder | N/A | The two first links have equal transaction hrefs; different exact operation IDs and labels remain visible. | 3 | 1 |
+| S5 | Check what came from Horizon | 25 | Point at the three real comparison source requests, then scroll through the last returned rows to Try live Testnet. | S5 “How could a…” | recorder | N/A | Three distinct official Testnet source URLs; Try live Testnet and the exercise limits visible. | 3 | 1 |
+| S6 | Ask Testnet again | 35 | Click Try live Testnet. Accept and inspect only the real resulting page. Show the returned provenance and exact comparison; glide over request labels. | S6 “Try live Testnet…” | recorder | N/A | Actual live request action; provenance must be Live Testnet responses or correctly labelled full captured fallback with reason. No injected responses. | 3 | 1 |
+| S7 | The question to take back to your reader | 14 | showCard outro: private project repo QR; fixed-sample exercise, not a delivery guarantee. | S7 “Ask which operation…” | recorder | N/A | Private repository URL and explicit private / limits line visible; no claim of entrant identity or eligibility. | 1 | 1 |
 
 ## 4 — Narration script
 
@@ -119,18 +119,18 @@ Export: 1080p h264, exports/demo-final.mp4. Mechanics: references/demo-stack.md.
 
 | check | scene(s) | pass/fail | note |
 |---|---|---|---|
-| money shot visible | | | |
-| text legible at 1080p | | | |
-| captions present + synced | | | |
-| no capture yellow border | | | N/A unless a gfxcapture scene exists |
-| no secret / no address that shouldn't be on screen | | | |
-| per-scene duration within budget | | | |
-| total duration within ±10% | | | |
-| audio present, loudness sane | | | |
-| pointer visible at every click | | | |
-| title and captions clear of the product | | | |
-| narration matches the recorded result | | | |
-| page errors reviewed (each listed with a verdict) | | | |
+| money shot visible | S3–S4 | PASS | Full-size decoded frames: older 27441228953956353 labelled Repeated · row 3 and last-completed 27441228953956354 labelled Starts at row 4. |
+| text legible at 1080p | all | PASS | All 24 start/middle/end decoded QC images and eight end states reviewed; 1920×1080 originals verify the digits, labels, headers and links. Dense table is best viewed full-size. |
+| captions present + synced | all | PASS | 36 original sentence clips, 36 measured SRT entries, hard-burned sentence captions and decoded speech. Silence at ends of some scenes is an intentional reading hold. |
+| no capture yellow border | all | N/A | Headless browser only. Rust-coloured outline is the real comparison-section keyboard focus, not a desktop capture border. |
+| no secret / no address that shouldn't be on screen | all | PASS | 24 final frames and eight ends inspected; only fixed public operation identifiers, intended source links and explicitly private repo QR. No personal session, wallet, secret or private record displayed. |
+| per-scene duration within budget | S0–S7 | PASS | Measured lengths in seconds: s0 9.27, s1 23.07, s2 24.20, s3 28.13, s4 23.13, s5 25.23, s6 35.17, s7 14.20. No failed or dropped scene. |
+| total duration within ±10% | all | PASS | Final container 182.544s; target 180s, +1.41%. Kit scene timeline 182.40s. Nominal 30 fps; container average 6466560/215591 because of segment boundaries. |
+| audio present, loudness sane | all | PASS | Full decoded AAC, 48 kHz; integrated −14.7 LUFS, true peak −0.7 dBFS, no clipping or music. The stock finish pass corrected +1.8 dB. No subjective listening: direct audio input unavailable. Offline speech recognition of the actual muxed AAC matched 97.95% of reference sequence tokens, including the critical three-five-three / three-five-four and limits; remaining ASR variants were singular/tense or numeral representation. Synthetic voice: Kokoro ONNX full, af_heart. |
+| pointer visible at every click | S3, S6 | PASS | The recording’s blue pointer visibly reaches Resume both and Try live Testnet; before/after frames plus unmocked document navigation verify both selections. |
+| title and captions clear of the product | all | PASS | Scene titles in top margin, captions in separate lower margin under actual application pixels. Stock title/outro cards have no concealed product actions. |
+| narration matches the recorded result | S1–S7 | PASS | S1–S5 captured label; S6 genuine real Testnet attempt matched, live badge on camera. Same transaction for the two different IDs confirmed by identical actual link destinations; no transaction hash is printed onscreen. No claim of transfer creation, guarantees or entrant identity. |
+| page errors reviewed (each listed with a verdict) | all | PASS | Source recording complete: [], no page errors, no blocked scenes, no failed take, first take kept for 8/8 scenes. No errors suppressed. |
 
 ## 7 — Publish block
 
@@ -153,3 +153,9 @@ Export: 1080p h264, exports/demo-final.mp4. Mechanics: references/demo-stack.md.
 | 2026-12-22 | scripted | demo-studio |
 | 2026-12-22 22:04 UTC | approved | independent scriptreview; exact signed call sheet e2ffe520857702ecbcf6dd8707cf3199be1a0c38f9bb08abde947092ba4cc5b9 |
 | 2026-12-22T22:05:36Z | pre-flight verified | demo lead; 7/7; exact browser and encoder verified |
+| 2026-12-22T22:16:51Z | rehearsed (silent preview) | demo lead; integrated review of end states, decoded QC frames and cut after stock produce |
+| 2026-12-22T22:16:51Z | recorded (8/8 scenes) | demo lead; all kept take 1; native/wallet N/A |
+| 2026-12-22T22:16:51Z | narrated (kokoro-onnx full, af_heart) | demo lead; 36 measured sentence clips, no music |
+| 2026-12-22T22:16:51Z | assembled | demo lead; kit compose and burned caption track |
+| 2026-12-22T22:16:51Z | finished (I=-14.7) | demo lead; verified −0.7 dBTP AAC |
+| 2026-12-22T22:16:51Z | QC passed [residuals: dense rows best at full size; no subjective listening, offline decoded-speech review] | demo lead; 24 final frames + eight end states; independent watch pending |
