@@ -4,10 +4,10 @@
 Stellar Hacks: Full Orbit | https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail | 2026-12-29 20:00 UTC (Dec 30 01:30 IST). Working product 30, innovation 25, market fit 25, code quality 20.
 
 ## Project repo
-Pipeline-created private repo: https://github.com/vicarious-stack/cursor-clinic . Hub fast-forwarded the originally event-named repo, renamed it and verified remote main 0482089c4122aa81a5a829b0f3425199fff2ab8f and PRIVATE visibility on 2026-12-22 at 20:27 UTC.
+Pipeline-created private repo: https://github.com/vicarious-stack/cursor-clinic . The hub renamed the original event-named repo at 20:27 UTC; last verified PRIVATE main is 9ecc36a415d5817fde2d3f55d1bbc4c9f23933cb (architecture, 21:09 UTC). The private preflight push is pending.
 
 ## Tollgate
-docs/tollgate/2026-12-22-tollgate.md: 0 clear after canonical push; 1 preflight rows 1–4 pass (20:28 recheck); 2 project-specific stack card appended, new-session boot, preflight and verified architecture push pending; 2.5 native blocked/20 deferred; 3 submission blocked. Session-scoped checks must be renewed.
+docs/tollgate/2026-12-22-tollgate.md: 0a and 0 CLEAR (matching pack and private brief); 1 CLEAR (architecture approved and canonical private push verified at 21:09 UTC); 2 stack CLEAR (fresh 21:14 UTC boot, five stack rows and row 9; routing row 18 degraded, not blocking). Local concierge preflight ledger awaits exact-tip audit and hub-only private push/verification before Task 1. 2.5 native BLOCKED if required (6, 8, 10); browser-only route conditional, row 20 deferred. 3 closing BLOCKED (unbound portal identity and unresolved public-history rights). Session-scoped capabilities are not permanent.
 
 ## Goal
 Build one distinct, testable project inside the four-project queue. Locked contract: docs/autopilot/2026-12-22-campaign-contract.md.
@@ -17,13 +17,13 @@ One open pool. Developer tooling / operations hint, sponsor depth Stellar core. 
 
 ## Step status
 0a: done by pack reuse, docs/resources/2026-12-16-stellar-hacks-full-orbit/INDEX.md plus event/tracks/sponsor docs. Within 7 days of pack date. Original pack is preserved as supplied, not presented as fresh extraction. Platform live count is current in hub, pack counts historical.
-0: complete. The independently approved/re-audited brief was pushed and renamed privately on the exact hub-verified canonical tip; the framing report and architect kickoff were released. Step 1: all local artifacts and six mechanical checks complete; first independent pre-push audit found three deviations, all locally corrected; fresh exact-tip re-audit passed on 6a4d6e73. Hub verified canonical private main 9ecc36a415d5817fde2d3f55d1bbc4c9f23933cb at 21:09 UTC. Step 1 complete. Step 2 preflight completed locally; implementation and steps 2.5/3 closing pending. No product or submission claimed.
+0: complete. The independently approved/re-audited brief was pushed and renamed privately on the exact hub-verified canonical tip; the framing report and architect kickoff were released. Step 1: all local artifacts and six mechanical checks complete; first independent pre-push audit found three deviations, all locally corrected; fresh exact-tip re-audit passed on 6a4d6e73. Hub verified canonical private main 9ecc36a415d5817fde2d3f55d1bbc4c9f23933cb at 21:09 UTC. Step 1 complete. Step 2 in progress: docs/gates/2026-12-22-gate-ledger.md prepared locally; exact-tip preflight audit and private push/verification required. Task 1 not dispatched; 0/9 build tasks. Steps 2.5 and 3 closing pending. No product or submission claimed.
 
 ## Next action
 Push and verify the private preflight ledger, then dispatch ready Task 1 under the orchestrator. The three fixed read-only GETs and all tasks require no secrets. No submission or publication until separate gates.
 
 ## Open blockers
-DoraHacks login absent at intake. No automatic submission; later manual account/eligible entry required. No cloud native/extension access established.
+DoraHacks login absent and no eligible entrant identity bound: no automatic form fill or submission. Full-history private material and unresolved third-party/public license rights must be cleared before any disclosure; no public release. No cloud native/extension access established, and none is needed for the build.
 
 ## Decisions
 No given repo and matching event pack → reuse Step 0a, start 0. Organizer: Stellar Hacks on behalf of SDF.
@@ -53,6 +53,8 @@ KIT-SILENT: one open pool means no formal second track; hint is a build area onl
 DoraHacks submission: no account identity bound. Use a verified eligible account manually; never infer from the GitHub login.
 
 ## Timing
+
+- P1E3 preflight: 21:09–21:11 UTC boot/inventory; first audit found documentary deviations 21:13. Repeated ordered session proof 21:14:12–21:14:16; 21:15–21:16:46 UTC independent round-1 re-audit and final correction of current summaries/table. No product work performed. Hub handoff and post-push confirmation are separate.
 
 2026-12-22 21:09–21:11 UTC: isolated verified architecture boot, all locked source files read, nine-task/21-edge DAG rechecked; preflight and stack checks below. No external account, key, transaction or GitHub action by this lead.
 - 20:26–20:27 UTC: Step 0 re-audit passed. Hub verified and pushed the audited bundle, renamed the event repo to cursor-clinic, updated its description and verified PRIVATE visibility and remote main 0482089c4122aa81a5a829b0f3425199fff2ab8f; no force push. Step 0 closed.
@@ -165,14 +167,14 @@ External campaign handoff evidence receipts (hub storage, not additional project
   - Independent design sections A–F and later optional-only limit approved. Sole spec: docs/superpowers/specs/2026-12-22-cursor-clinic-design.md. Exact committed blob approved separately before planning.
 - [x] Stage 3 — Decompose into plans
   - One complete nine-task plan: docs/superpowers/plans/2026-12-22-cursor-clinic.md. One subsystem. The late README task resolves template R1, v1, and the exact event overlay “How to run”.
-- [ ] Stage 4 — Review and hand off
+- [x] Stage 4 — Review and hand off
   - [x] §4 plan review (three corrections), scoped correction, then independent APPROVED re-review. Nine-task plan and exact spec byte-identities verified.
   - [x] docs/superpowers/manifest.json generated from that approved plan; six mechanical checks independently clean, 9 tasks/21 direct edges.
   - [x] docs/gates/submission-draft.md contains documented platform fields and only named public repo/video outputs deferred. docs/tollgate/2026-12-22-tollgate.md has boot-safe versioned stack probes, independently checked at architecture feasibility only.
   - [x] Local spec, plan, manifest, draft, runsheet and stack rows committed on main. No changed paths outside docs. Exact downstream kickoffs prepared privately from the kit: orchestrator-kickoff.txt; preflight-kickoff.txt. Do not launch until canonical baton is verified.
   - [x] First independent conformance audit returned three deviations; historical records, exact template correction/real re-ingest, corrected read-only stack checks, reviewed Task 8 transport and byte-identical regenerated manifest verified.
   - [x] Independent re-audit on corrected architecture tip 6a4d6e73d80edaf620ae8f3f241a93634d32ecea passed all checks and closed all three prior deviations; see signed receipt below.
-  - [ ] Hub fast-forward, pushed main and private visibility verification pending. Under LEAD §§1, 5, 8 the hub alone can complete this last part. Keep the enclosing Stage 4 checkbox open until its canonical receipt.
+  - [x] Hub verified private push of exact main 9ecc36a415d5817fde2d3f55d1bbc4c9f23933cb at 21:09 UTC; P1/hub-arch-receipt.md.
 
 ### Step 1 evidence receipts (private handoff files; not user-facing submission artifacts)
 - a580b4d4e0800b67c32043c7ca18e95ec50757c4e606a32ef730f48bdfe80b5d  worker-kickoff.txt
@@ -267,3 +269,9 @@ State: concierge Stage 1 inventory → nine ungated manifest tasks plus implicit
 - P1/build/orchestrator-kickoff.txt SHA256 1f56d9599d5febdef980f44deac4c6c14aec8c64bf534c39ad24d92c19149c14
 - P1/build/preflight-repeat.txt SHA256 a07f6afe28f300be5e3f803365f5a29d6a3339f0fb219230ce9d3301206f94c1
 - P1/build/preflight-audit.md SHA256 ee257d49191af53384ace181b3baa82b5ac37e60d93b21e0fa0f7f0504874fe4
+
+Preflight correction round 2: authoritative 20-row matrix now separates fix hints, current result and last-checked session; runsheet summary aligned with actual canonical/private architecture push and current stack. Both prior audit reports retained outside the project; final exact-tip PASS and timing are delivered as an external signed receipt to avoid self-mutating the audited tip.
+
+Chronology qualification: first ledger committed at 724a9b4f (21:11:49 UTC); it already existed when the no-action concierge rerun began at 21:14:12 UTC. Orchestrator input/DAG and stack/routing follow that rerun inventory and classification, ending 21:14:16 UTC. Correction of the same existing ledger and authoritative records was committed at 836e5924 (21:14:37 UTC), *after* those probes. No product work began in between.
+
+- P1/build/preflight-audit2.md SHA256 fa81c01122982d49aa3346974b829fbb3a48e541c7a96fcf738a40deddf34288 (independent DEVIATIONS on 836e5924).
