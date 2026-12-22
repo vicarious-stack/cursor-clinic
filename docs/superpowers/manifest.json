@@ -1,0 +1,376 @@
+{
+  "project": "cursor-clinic",
+  "spec": "docs/superpowers/specs/2026-12-22-cursor-clinic-design.md",
+  "subsystems": [
+    "cursor-clinic"
+  ],
+  "tasks": [
+    {
+      "id": "cursor-clinic:1",
+      "subsystem": "cursor-clinic",
+      "title": "Establish reproducible strict Node tooling",
+      "plan": "docs/superpowers/plans/2026-12-22-cursor-clinic.md",
+      "depends_on": [],
+      "effort": "low",
+      "files": {
+        "create": [
+          "package.json",
+          "package-lock.json",
+          "tsconfig.json",
+          "scripts/build.mjs"
+        ],
+        "modify": [
+          ".gitignore"
+        ],
+        "test": [
+          "tests/tooling.test.ts"
+        ]
+      },
+      "provides": [
+        "npm run build -> dist/",
+        "npm test -> compiled node:test suite"
+      ],
+      "requires": [],
+      "gate": {
+        "run": "npm ci --cache .npm-cache --ignore-scripts --no-audit --no-fund && npm test && node node_modules/typescript/bin/tsc --version && printf 'PASS tooling\\n'",
+        "expect": "PASS tooling"
+      },
+      "commit": "build: establish strict local TypeScript tooling",
+      "human_gate": false,
+      "allow_empty": false,
+      "status": "pending",
+      "model_tier": "fast"
+    },
+    {
+      "id": "cursor-clinic:2",
+      "subsystem": "cursor-clinic",
+      "title": "Preserve authentic capture bytes and validate the fixed source shape",
+      "plan": "docs/superpowers/plans/2026-12-22-cursor-clinic.md",
+      "depends_on": [
+        "cursor-clinic:1"
+      ],
+      "effort": "high",
+      "files": {
+        "create": [
+          "assets/cursor-clinic-source.json",
+          "src/sample.ts"
+        ],
+        "modify": [],
+        "test": [
+          "tests/sample.test.ts"
+        ]
+      },
+      "provides": [
+        "type Operation = Readonly<{ id: string; paging_token: string; type: string; transaction_hash: string }>",
+        "type PageKey = \"initial\" | \"older_checkpoint\" | \"last_completed_checkpoint\"",
+        "type Page = Readonly<{ url: string; records: readonly Operation[] }>",
+        "type Cohort = Readonly<Record<PageKey, Page>>",
+        "pageKeys: readonly PageKey[]",
+        "sourceUrl(key: PageKey): string",
+        "transactionUrl(hash: string): string",
+        "parseHorizonPage(key: PageKey, payload: unknown): Page",
+        "loadCapture(): Cohort"
+      ],
+      "requires": [
+        "npm run build -> dist/"
+      ],
+      "gate": {
+        "run": "npm ci --cache .npm-cache --ignore-scripts --no-audit --no-fund && npm run build && node --test dist/tests/sample.test.js && printf 'PASS capture\\n'",
+        "expect": "PASS capture"
+      },
+      "commit": "feat: preserve and validate the fixed Horizon sample",
+      "human_gate": false,
+      "allow_empty": false,
+      "status": "pending",
+      "model_tier": "top"
+    },
+    {
+      "id": "cursor-clinic:3",
+      "subsystem": "cursor-clinic",
+      "title": "Classify repeat by exact handled ID",
+      "plan": "docs/superpowers/plans/2026-12-22-cursor-clinic.md",
+      "depends_on": [
+        "cursor-clinic:1",
+        "cursor-clinic:2"
+      ],
+      "effort": "medium",
+      "files": {
+        "create": [
+          "src/replay.ts"
+        ],
+        "modify": [],
+        "test": [
+          "tests/replay.test.ts"
+        ]
+      },
+      "provides": [
+        "deriveReplay(cohort: Cohort): ReplayModel",
+        "type ReplayRow = Readonly<{ operation: Operation; repeated: boolean; first: boolean; initialRow: number | null }>",
+        "type ReplayBranch = Readonly<{ cursor: string; page: Page; rows: readonly ReplayRow[]; firstId: string }>",
+        "type ReplayModel = Readonly<{ initial: Page; stopAfter: 3; older: ReplayBranch; lastCompleted: ReplayBranch }>"
+      ],
+      "requires": [
+        "npm run build -> dist/",
+        "type Operation = Readonly<{ id: string; paging_token: string; type: string; transaction_hash: string }>",
+        "type PageKey = \"initial\" | \"older_checkpoint\" | \"last_completed_checkpoint\"",
+        "type Page = Readonly<{ url: string; records: readonly Operation[] }>",
+        "type Cohort = Readonly<Record<PageKey, Page>>",
+        "loadCapture(): Cohort"
+      ],
+      "gate": {
+        "run": "npm ci --cache .npm-cache --ignore-scripts --no-audit --no-fund && npm run build && node --test dist/tests/replay.test.js && printf 'PASS replay\\n'",
+        "expect": "PASS replay"
+      },
+      "commit": "feat: classify repeats against the handled operation prefix",
+      "human_gate": false,
+      "allow_empty": false,
+      "status": "pending"
+    },
+    {
+      "id": "cursor-clinic:4",
+      "subsystem": "cursor-clinic",
+      "title": "Load one captured or one wholly verified live cohort",
+      "plan": "docs/superpowers/plans/2026-12-22-cursor-clinic.md",
+      "depends_on": [
+        "cursor-clinic:1",
+        "cursor-clinic:2"
+      ],
+      "effort": "high",
+      "files": {
+        "create": [
+          "src/source.ts"
+        ],
+        "modify": [],
+        "test": [
+          "tests/source.test.ts"
+        ]
+      },
+      "provides": [
+        "type SourceMode = \"captured\" | \"live\"",
+        "type SourceResult = { mode: \"captured\"; cohort: Cohort; fallbackReason?: \"unavailable\" | \"sample-mismatch\" } | { mode: \"live\"; cohort: Cohort }",
+        "loadReplaySource(mode: SourceMode, request?: typeof fetch): Promise<SourceResult>"
+      ],
+      "requires": [
+        "npm run build -> dist/",
+        "type Operation = Readonly<{ id: string; paging_token: string; type: string; transaction_hash: string }>",
+        "type PageKey = \"initial\" | \"older_checkpoint\" | \"last_completed_checkpoint\"",
+        "type Page = Readonly<{ url: string; records: readonly Operation[] }>",
+        "type Cohort = Readonly<Record<PageKey, Page>>",
+        "sourceUrl(key: PageKey): string",
+        "parseHorizonPage(key: PageKey, payload: unknown): Page",
+        "loadCapture(): Cohort"
+      ],
+      "gate": {
+        "run": "npm ci --cache .npm-cache --ignore-scripts --no-audit --no-fund && npm run build && node --test dist/tests/source.test.js && printf 'PASS source\\n'",
+        "expect": "PASS source"
+      },
+      "commit": "feat: add bounded atomic Testnet verification",
+      "human_gate": false,
+      "allow_empty": false,
+      "status": "pending",
+      "model_tier": "top"
+    },
+    {
+      "id": "cursor-clinic:5",
+      "subsystem": "cursor-clinic",
+      "title": "Render the accessible before and comparison states",
+      "plan": "docs/superpowers/plans/2026-12-22-cursor-clinic.md",
+      "depends_on": [
+        "cursor-clinic:1",
+        "cursor-clinic:2",
+        "cursor-clinic:3",
+        "cursor-clinic:4"
+      ],
+      "effort": "high",
+      "files": {
+        "create": [
+          "src/view.ts"
+        ],
+        "modify": [],
+        "test": [
+          "tests/view.test.ts"
+        ]
+      },
+      "provides": [
+        "renderPage(source: SourceResult, showReplay: boolean): string"
+      ],
+      "requires": [
+        "npm run build -> dist/",
+        "type Operation = Readonly<{ id: string; paging_token: string; type: string; transaction_hash: string }>",
+        "type PageKey = \"initial\" | \"older_checkpoint\" | \"last_completed_checkpoint\"",
+        "type Page = Readonly<{ url: string; records: readonly Operation[] }>",
+        "type Cohort = Readonly<Record<PageKey, Page>>",
+        "transactionUrl(hash: string): string",
+        "loadCapture(): Cohort",
+        "deriveReplay(cohort: Cohort): ReplayModel",
+        "type ReplayRow = Readonly<{ operation: Operation; repeated: boolean; first: boolean; initialRow: number | null }>",
+        "type ReplayBranch = Readonly<{ cursor: string; page: Page; rows: readonly ReplayRow[]; firstId: string }>",
+        "type ReplayModel = Readonly<{ initial: Page; stopAfter: 3; older: ReplayBranch; lastCompleted: ReplayBranch }>",
+        "type SourceResult = { mode: \"captured\"; cohort: Cohort; fallbackReason?: \"unavailable\" | \"sample-mismatch\" } | { mode: \"live\"; cohort: Cohort }"
+      ],
+      "gate": {
+        "run": "npm ci --cache .npm-cache --ignore-scripts --no-audit --no-fund && npm run build && node --test dist/tests/view.test.js && printf 'PASS view\\n'",
+        "expect": "PASS view"
+      },
+      "commit": "feat: show the exact replay and provenance in accessible HTML",
+      "human_gate": false,
+      "allow_empty": false,
+      "status": "pending",
+      "model_tier": "top"
+    },
+    {
+      "id": "cursor-clinic:6",
+      "subsystem": "cursor-clinic",
+      "title": "Serve the loopback app and responsive styles",
+      "plan": "docs/superpowers/plans/2026-12-22-cursor-clinic.md",
+      "depends_on": [
+        "cursor-clinic:1",
+        "cursor-clinic:2",
+        "cursor-clinic:4",
+        "cursor-clinic:5"
+      ],
+      "effort": "high",
+      "files": {
+        "create": [
+          "src/server.ts",
+          "src/start.ts",
+          "assets/clinic.css"
+        ],
+        "modify": [],
+        "test": [
+          "tests/http.test.ts"
+        ]
+      },
+      "provides": [
+        "createClinicServer(options?: { request?: typeof fetch }): Server",
+        "npm start -> http://127.0.0.1:4173/"
+      ],
+      "requires": [
+        "npm run build -> dist/",
+        "npm test -> compiled node:test suite",
+        "loadCapture(): Cohort",
+        "type SourceMode = \"captured\" | \"live\"",
+        "type SourceResult = { mode: \"captured\"; cohort: Cohort; fallbackReason?: \"unavailable\" | \"sample-mismatch\" } | { mode: \"live\"; cohort: Cohort }",
+        "loadReplaySource(mode: SourceMode, request?: typeof fetch): Promise<SourceResult>",
+        "renderPage(source: SourceResult, showReplay: boolean): string"
+      ],
+      "gate": {
+        "run": "npm ci --cache .npm-cache --ignore-scripts --no-audit --no-fund && npm test && printf 'PASS HTTP\\n'",
+        "expect": "PASS HTTP"
+      },
+      "commit": "feat: run the Cursor Clinic locally with accessible responsive styling",
+      "human_gate": false,
+      "allow_empty": false,
+      "status": "pending",
+      "model_tier": "top"
+    },
+    {
+      "id": "cursor-clinic:7",
+      "subsystem": "cursor-clinic",
+      "title": "Prove the built money shot with a real keyboard and browser",
+      "plan": "docs/superpowers/plans/2026-12-22-cursor-clinic.md",
+      "depends_on": [
+        "cursor-clinic:1",
+        "cursor-clinic:6"
+      ],
+      "effort": "medium",
+      "files": {
+        "create": [
+          "scripts/browser-proof.mjs",
+          "docs/evidence/browser/cursor-clinic-before.png",
+          "docs/evidence/browser/cursor-clinic-compare.png",
+          "docs/evidence/browser/cursor-clinic-narrow.png",
+          "docs/evidence/browser/receipt.json"
+        ],
+        "modify": [],
+        "test": []
+      },
+      "provides": [
+        "node scripts/browser-proof.mjs -> built desktop and mobile capture receipt"
+      ],
+      "requires": [
+        "npm run build -> dist/",
+        "npm start -> http://127.0.0.1:4173/"
+      ],
+      "gate": {
+        "run": "npm ci --cache .npm-cache --ignore-scripts --no-audit --no-fund && npm run build && qa_root=$(mktemp -d) && trap 'rm -rf -- \"$qa_root\"' EXIT && mkdir -m 700 \"$qa_root/browser-tmp\" && npm install --prefix \"$qa_root\" --cache \"$qa_root/cache\" --no-save --no-audit --no-fund --ignore-scripts --fetch-retries=0 --fetch-timeout=15000 playwright-core@1.56.1 @sparticuz/chromium@141.0.0 && QA_ROOT=\"$qa_root\" TMPDIR=\"$qa_root/browser-tmp\" node scripts/browser-proof.mjs",
+        "expect": "PASS browser"
+      },
+      "commit": "test: prove the money shot in isolated headless Chromium",
+      "human_gate": false,
+      "allow_empty": false,
+      "status": "pending"
+    },
+    {
+      "id": "cursor-clinic:8",
+      "subsystem": "cursor-clinic",
+      "title": "Record a separate actual live-attempt verdict",
+      "plan": "docs/superpowers/plans/2026-12-22-cursor-clinic.md",
+      "depends_on": [
+        "cursor-clinic:1",
+        "cursor-clinic:6"
+      ],
+      "effort": "medium",
+      "files": {
+        "create": [
+          "scripts/live-proof.mjs"
+        ],
+        "modify": [],
+        "test": []
+      },
+      "provides": [
+        "node scripts/live-proof.mjs -> observed live-or-capture-fallback receipt"
+      ],
+      "requires": [
+        "npm run build -> dist/",
+        "createClinicServer(options?: { request?: typeof fetch }): Server"
+      ],
+      "gate": {
+        "run": "npm ci --cache .npm-cache --ignore-scripts --no-audit --no-fund && npm run build && if node --help | grep -- '--use-env-proxy' >/dev/null; then node --use-env-proxy scripts/live-proof.mjs; else node scripts/live-proof.mjs; fi",
+        "expect": "PASS live-attempt receipt"
+      },
+      "commit": "test: record actual in-app Testnet or honest capture fallback",
+      "human_gate": false,
+      "allow_empty": false,
+      "status": "pending"
+    },
+    {
+      "id": "cursor-clinic:9",
+      "subsystem": "cursor-clinic",
+      "title": "Write the judge-path README and verify its locked schema",
+      "plan": "docs/superpowers/plans/2026-12-22-cursor-clinic.md",
+      "depends_on": [
+        "cursor-clinic:1",
+        "cursor-clinic:6",
+        "cursor-clinic:7",
+        "cursor-clinic:8"
+      ],
+      "effort": "medium",
+      "files": {
+        "create": [],
+        "modify": [
+          "README.md"
+        ],
+        "test": []
+      },
+      "provides": [
+        "README.md -> R1-web-app v1 + event-overlay"
+      ],
+      "requires": [
+        "npm run build -> dist/",
+        "npm test -> compiled node:test suite",
+        "npm start -> http://127.0.0.1:4173/",
+        "node scripts/browser-proof.mjs -> built desktop and mobile capture receipt",
+        "node scripts/live-proof.mjs -> observed live-or-capture-fallback receipt"
+      ],
+      "gate": {
+        "run": "node --input-type=module -e 'import {readFileSync} from \"node:fs\"; const lines=readFileSync(\"README.md\",\"utf8\").split(/\\r?\\n/); const stamp=\"<!-- readme-schema: R1-web-app v1 + event-overlay -->\"; const want=[\"# Cursor Clinic\",\"## Demo\",\"## What it does\",\"## Quickstart\",\"## Built at Stellar Hacks: Full Orbit\",\"## How it works\",\"## Tech stack\",\"## Run locally\",\"## How to run\",\"## License\"]; const rows=[]; let fence=\"\"; for (const line of lines) { const token=/^ {0,3}(\\x60{3,}|~{3,})(.*)$/.exec(line); if(fence){if(token&&token[1][0]===fence[0]&&token[1].length>=fence.length&&!token[2].trim())fence=\"\";continue;} if(token){fence=token[1];continue;} if(/^#{1,2} /.test(line))rows.push(line); } if(fence||lines[0]!==stamp||JSON.stringify(rows)!==JSON.stringify(want)){console.error(\"FAIL README schema\");process.exitCode=1;}else console.log(\"PASS\");'",
+        "expect": "PASS"
+      },
+      "commit": "docs: give judges the exact local run and source evidence",
+      "human_gate": false,
+      "allow_empty": false,
+      "status": "pending"
+    }
+  ]
+}
