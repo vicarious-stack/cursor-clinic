@@ -4,7 +4,7 @@
 Stellar Hacks: Full Orbit | https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail | 2026-12-29 20:00 UTC (Dec 30 01:30 IST). Working product 30, innovation 25, market fit 25, code quality 20.
 
 ## Project repo
-Pipeline-created private repo: https://github.com/vicarious-stack/stellar-hacks-full-orbit-2026 . Hub verified remote main 091455457def1f4a01335c08dcd8ad0fb5fc8dd3.
+Pipeline-created private repo: https://github.com/vicarious-stack/cursor-clinic . Hub fast-forwarded the originally event-named repo, renamed it and verified remote main 0482089c4122aa81a5a829b0f3425199fff2ab8f and PRIVATE visibility on 2026-12-22 at 20:27 UTC.
 
 ## Tollgate
 docs/tollgate/2026-12-22-tollgate.md: 0 clear after canonical push; 1 stage inputs pending; 2 pending stack rows; 2.5 native blocked/20 deferred; 3 submission blocked. Session-scoped checks must be renewed.
@@ -17,10 +17,10 @@ One open pool. Developer tooling / operations hint, sponsor depth Stellar core. 
 
 ## Step status
 0a: done by pack reuse, docs/resources/2026-12-16-stellar-hacks-full-orbit/INDEX.md plus event/tracks/sponsor docs. Within 7 days of pack date. Original pack is preserved as supplied, not presented as fresh extraction. Platform live count is current in hub, pack counts historical.
-0: locally committed candidate, `docs/idea-forge/2026-12-22-cursor-clinic-brief.md`; independently approved. Local baton checks pass; independent conformance audit and canonical push/rename pending. 1, 2, 2.5, 3: pending. Requested gpt-6.2-astra xhigh; resolved model not independently verifiable.
+0: complete. The independently approved/re-audited brief was pushed and renamed privately on the exact hub-verified canonical tip; the framing report and architect kickoff were released. Step 1: in progress; Steps 2, 2.5 and 3: pending. No product or submission claimed.
 
 ## Next action
-Lead: obtain independent conformance audit, then return the bundle to hub for a fast-forward push, private repo rename and exact remote main verification before Step 1.
+Architect: obtain design and written-spec approvals, then prepare plans, manifest and the checked handoff. The current event portal login remains unavailable.
 
 ## Open blockers
 DoraHacks login absent at intake. No automatic submission; later manual account/eligible entry required. No cloud native/extension access established.
@@ -41,6 +41,8 @@ KIT-SILENT: one open pool means no formal second track; hint is a build area onl
 DoraHacks submission: no account identity bound. Use a verified eligible account manually; never infer from the GitHub login.
 
 ## Timing
+- 20:26–20:27 UTC: Step 0 re-audit passed. Hub verified and pushed the audited bundle, renamed the event repo to cursor-clinic, updated its description and verified PRIVATE visibility and remote main 0482089c4122aa81a5a829b0f3425199fff2ab8f; no force push. Step 0 closed.
+- 20:28 UTC: fresh Step 1 lead rechecked kit, canonical bundle/receipt, clean main, git/identity/ignore rules and Step 1 card rows 1–4. No wallet or privileged account accessed. Stage 1 began with the architect producer on a distinct scratch clone.
 2026-12-22 19:54:15 UTC: P1 clock/boot started; fixed deadline 22:54:15 UTC. 19:55 UTC: local contract, imported pack, bootstrap bundle handed to hub; waiting for private remote receipt. 2026-12-22T19:56:38Z: local campaign tollgate checks complete; waiting is counted.
 - 19:57–20:00 UTC: confirm event inputs, three lens passes, cliché/bolder pass and knockout; draft staged for blind review.
 - 20:00–20:06 UTC: two blind tables and pairwise check finalized; continuity restored after lead state unavailable. Remote clock not reset.
@@ -98,5 +100,5 @@ External campaign handoff evidence receipts (hub storage, not additional project
   - Output: independent tables, bounded prior art and head-to-head/pressure evidence, selected one fallback.
 - [x] Step 3.5 — Framing pass (before writing the brief)
   - Output: cold-reader round 1, judge-panel objections and handled/residual weaknesses.
-- [ ] Step 4 — Commit to one brief and hand off to the architect
+- [x] Step 4 — Commit to one brief and hand off to the architect
   - Output: local brief commit and exact kickoff; hub push/rename verification pending; not yet a passed step.
