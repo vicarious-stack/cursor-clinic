@@ -1,0 +1,25 @@
+{
+  "chromium": "141.0.7390.0",
+  "source": "Captured Testnet responses",
+  "result": "27441228953956353 repeated; 27441228953956354 first after the last-completed save",
+  "files": [
+    {
+      "name": "cursor-clinic-before.png",
+      "width": 1280,
+      "height": 900,
+      "sha256": "b483a862bcbf61350895345b77f6aa2ad3302485ca25270e7d51a1a1c680c72f"
+    },
+    {
+      "name": "cursor-clinic-compare.png",
+      "width": 1280,
+      "height": 900,
+      "sha256": "ae0d44b0fbc2b1f712951d7b7a1cf720c930365e4222a932862fd28ae44f2ff7"
+    },
+    {
+      "name": "cursor-clinic-narrow.png",
+      "width": 360,
+      "height": 780,
+      "sha256": "2a95c40194fcb649287d20fa290946d78c7ecf8a097cebd2db527191729beb87"
+    }
+  ]
+}
