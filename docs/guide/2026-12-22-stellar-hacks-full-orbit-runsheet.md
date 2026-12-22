@@ -4,7 +4,7 @@
 Stellar Hacks: Full Orbit | https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail | 2026-12-29 20:00 UTC (Dec 30 01:30 IST). Working product 30, innovation 25, market fit 25, code quality 20.
 
 ## Project repo
-Pipeline-created private repo: https://github.com/vicarious-stack/cursor-clinic . Latest confirmed remote: PRIVATE preflight main e139815be61336998e8584f2066c58e8904c625f independently audited and verified by the hub at 21:19 UTC, December 22. Later episode work remains private and local until the hub verifies a new push.
+Private https://github.com/vicarious-stack/cursor-clinic . Last verified remote: 432d9c29edaa8124a3ed522a71bc8268b6d0e24e, 21:42 UTC (P1/build/ep4/HUB.md). E5 build is local until an identity-bound hub push and separate remote SHA/privacy verification.
 
 ## Tollgate
 docs/tollgate/2026-12-22-tollgate.md: 0a/0/1 CLEAR; Step 2 preflight CLEAR (PRIVATE preflight main e139815be61336998e8584f2066c58e8904c625f independently audited and verified by the hub at 21:19 UTC, December 22); current Step 2 boot read-only stack PASS, row 18 degraded (effective dispatch model not attested). Step 2.5 native unavailable if needed; headless recording has a separate gate. Step 3 closing BLOCKED on full-history publication rights and portal entrant identity.
@@ -17,15 +17,18 @@ One open pool. Developer tooling / operations hint, sponsor depth Stellar core. 
 
 ## Step status
 0a: done by pack reuse, docs/resources/2026-12-16-stellar-hacks-full-orbit/INDEX.md plus event/tracks/sponsor docs. Within 7 days of pack date. Original pack is preserved as supplied, not presented as fresh extraction. Platform live count is current in hub, pack counts historical.
-0: complete. The independently approved/re-audited brief was pushed and renamed privately on the exact hub-verified canonical tip; the framing report and architect kickoff were released. Step 1: all local artifacts and six mechanical checks complete; first independent pre-push audit found three deviations, all locally corrected; fresh exact-tip re-audit passed on 6a4d6e73. Hub verified canonical private main 9ecc36a415d5817fde2d3f55d1bbc4c9f23933cb at 21:09 UTC. Step 1 complete. Step 2 in progress: canonical preflight verified, 6/9 tasks locally committed with independent lead gate proof. Browser and live proof remain pending. No demo, public release or submission.
+0: complete. The independently approved/re-audited brief was pushed and renamed privately on the exact hub-verified canonical tip; the framing report and architect kickoff were released. Step 1: all local artifacts and six mechanical checks complete; first independent pre-push audit found three deviations, all locally corrected; fresh exact-tip re-audit passed on 6a4d6e73. Hub verified canonical private main 9ecc36a415d5817fde2d3f55d1bbc4c9f23933cb at 21:09 UTC. Step 1 complete. Step 2: 9/9 exact planned commits on local main with per-task independent gate proof. Captured browser comparison and separate current in-app Testnet attempt verified; see P1E5. End-of-step conformance and private transport have separate receipts; do not infer a later remote push from this local candidate. No film, public release, licensing or submission.
 
 ## Next action
-Continue Step 2: fresh independent six-task checkpoint audit and private hub push, then separate episode for Tasks 7–9 using the exact verified bundle. No public or portal operation.
+Exact-tip independent end-of-build audit and, only on PASS, hub verification and private fast-forward. After verified private push, separate Step 2.5 demo-studio session for script/storyboard review, recording, final QC and an explicitly scoped private release handoff; then Step 3 gates. Publication and portal identity remain blocked.
 
 ## Open blockers
 DoraHacks login absent and no eligible entrant identity bound: no automatic form fill or submission. Full-history private material and unresolved third-party/public license rights must be cleared before any disclosure; no public release. No cloud native/extension access established, and none is needed for the build.
 
 ## Decisions
+- E5 source distinction: desktop/mobile browser acceptance uses captured Testnet responses and a simulated stop. Explicit live verification is a separate real app request. LIVE: all three verified public Testnet responses matched the fixed sample (3032 ms). This is not a production incident or an app-generated transfer.
+- Official narrow PNG shows part of the initial table and the comparison heading, not both results at once. The pinned-browser acceptance tests verify stacking/no horizontal overflow; the supplemental real 360px check deliberately scrolls to each first result and confirms it is visible. Keep all named deferred README assets untouched until their authorized closing pass.
+- Nonblocking routing degradation: configured pin not effective attestation. No outside or user actions by any executor. No speculative licensing or eligibility clearance.
 - Episode-4 audit correction D1: 21:20 stack checks actually preceded Task 1, but the separate session-scoped routing receipt did not. Do not backdate it. The post-build current probe at 2026-12-22T21:37:54Z confirmed Codex/per-spawn request knobs and no project overrides, but the fresh nested probe cannot attest effective model or effort. Maintain degraded/unverified; no product rebuild or increased privilege. This distinction supersedes inherited routing wording wherever a previous boot is cited. Route later sessions through their own fresh row-18 probe before dispatch.
 - Six-task episode boundary: exact deterministic local HTTP gate only. The captured example compares older first ID 27441228953956353 (row 3, already handled) to last-completed first ID 27441228953956354 (row 4). Website keyboard/screenshots, a real external Testnet read through the built app, verified README and full-build handoff remain Tasks 7–9. A green local HTTP gate does not claim a live request, a published entry, or a demo recording.
 - P1E4 native transport: sequential executors edit the main working tree of their private bundle clone; separate Git worktrees were not created in the lead repo. Tasks 3/4 alone ran concurrently in disjoint checkouts, same verified base fc414358d9f23c3b42b3447659849bbe949779bc. Canonical gate/commit serialized: Task 4 was independently applied to the reviewed Task 3 checkpoint before proof; no product path overlap.
@@ -57,6 +60,12 @@ KIT-SILENT: one open pool means no formal second track; hint is a build area onl
 DoraHacks submission: no account identity bound. Use a verified eligible account manually; never infer from the GitHub login.
 
 ## Timing
+
+- P1E5 start ~21:43 UTC after private hub receipt, fresh stack and no-op routing probe complete at 21:44:35 UTC before task dispatch.
+- Task 7: first worker red 2026-12-22T21:45:00.346172+00:00; independently reapplied and retested from 2026-12-22T21:46:07+00:00; final canonical gate 2026-12-22T21:47:36+00:00; accepted 2026-12-22T21:47:36+00:00. Gate wait includes isolated npm acquisition where applicable. One worker attempt, no product retry.
+- Task 8: first worker red 2026-12-22T21:45:02Z; independently reapplied and retested from 2026-12-22T21:47:36+00:00; final canonical gate 2026-12-22T21:48:11+00:00; accepted 2026-12-22T21:48:11+00:00. Gate wait includes isolated npm acquisition where applicable. One worker attempt, no product retry.
+- Task 9: first worker red 2026-12-22T21:48:45.343571+00:00; independently reapplied and retested from 2026-12-22T21:48:56+00:00; final canonical gate 2026-12-22T21:48:57+00:00; accepted 2026-12-22T21:48:57+00:00. Gate wait includes isolated npm acquisition where applicable. One worker attempt, no product retry.
+- Task 7/8 overlapped from their first red checks on identical base 0b785d6196b79af8a63f6c0597e38487fc66f05b. Integration was serial: 7 then 8. Task 9 was not dispatched until both canonical gates passed. 2026-12-22T21:49:26+00:00 integration/visual and handoff prep complete; exact-tip audit follows. Elapsed audit wait and any correction are recorded in the episode return.
 - P1E4 21:31:29–21:36:47 UTC: independent exact-tip audit of 47b4f8a0 found D1 (missing current dispatcher probe); all six genuine expected reds, all six gates and the captured loopback launcher independently reproduced. 21:37 UTC: separate harmless current row-18 check and documentation-only correction; exact report/timing of the ensuing independent re-audit belongs in P1/build/ep4/RETURN.md.
 - Task 1 timing clarification: after the worker green at 21:21:09 UTC and before the independent gate completed, the lead resumed across a runtime interruption, verified the same cloud-only checkout, reread the pinned sources and continued from the saved result. This wait remains included in the Task 1 interval; exact recovery-only time was not timestamped separately. No redispatch, duplicate preflight, clock reset or product edit. Later Tasks 3/4 overlap; their durations are not additive.
 - P1E4 six-task checkpoint prepared after 21:31:12 UTC on 2026-12-22; worker/lead waits and all task start/end times below. Fresh independent exact-tip audit follows. Its final verdict, waiting interval and overall episode end are timestamped externally in P1/build/ep4/RETURN.md and its named independent report so the verified Git tree will not be mutated after that audit. Historical states below are not current build claims.
@@ -351,3 +360,46 @@ Original frozen candidate 47b4f8a05d104a58b26b9809be23e041eebf66c5, audit1-devia
 
 2026-12-22T21:44:35Z · Fresh current-session orchestrator boot at private pushed 432d9c29edaa8124a3ed522a71bc8268b6d0e24e; immutable kit matched. Six exact prior task subjects verified; DAG permits disjoint 7/8, independent clones, then 9. Reviewed human-gate content: read-only exercise, self-owned loopback, fixed Stellar Testnet GETs; no human or publication action. All read-only stack blocks PASS; 2026-12-22T21:44:35Z P1E5 PRE-DISPATCH harness: CODEX_THREAD_ID present, CLAUDECODE absent, CLAUDE_CODE_EFFORT_LEVEL absent, CLAUDE_CODE_SUBAGENT_MODEL_FORCE absent, CLAUDE_CODE_SUBAGENT_MODEL absent; values not inspected or printed. Project-only .codex/config.toml and .codex/agents/*.toml count 0. No global settings. Native model+reasoning_effort per-spawn knobs; model list supports gpt-6.2-astra/xhigh. All-three-tier override one distinct model. Fresh harmless native probe requested gpt-6.2-astra/xhigh, returned exactly “unavailable”. Configured, not effective; routing: inherit / DEGRADED, nonblocking.
 
+
+### P1E5 immutable kit files and ordered orchestrator stages
+
+- b7c4db7ed2076b9d8cfd88803c926298cb6429aec07854a41fd93db3d58cfba3  README.md
+- 56b76d354963c7792e246a668f6002f5f534c352686f58730471c5508a27660a  references/roles.md
+- 5a37677d693187220dae5d1e85f11002572e54c135b026800250b12784c93521  references/conventions.md
+- 3bb0da2a5407724ea97a13122e53c2a9099f8d849dd1e14905c419da7392750d  references/repo-bootstrap.md
+- b8dfadd32572b7e5174c187064f9855304220f8813e62b71a38ca6c3028ea5ad  references/campaign-contract.md
+- fa98367a3acac5eae7fbdf3304482327a4b9161e15b10a085dd75d6524700f21  references/tollgate.md
+- 7dc8b2da37ddfbcf7cafc88a426d25470e27bc2ae3bb657a7d2a1c7517820a91  references/task-contract.md
+- 182a5ed58f12d4216972861461afb886c73da694365be65d30b6751e1522ff2c  references/model-routing.md
+- afd81ab910cd86e0d828ce565f8ded6c678a512f383fcf2682dddbaa71e5dee5  references/readme-schemas.md
+- 5a1fb952de6228aad9d3361e103845c23f641088cae0e699f048619534abdac0  guide/SKILL.md
+- 257b91f891ca7085d780b3f52d55c6f7d331315e40b0504c7b353ac55616f022  autopilot/SKILL.md
+- 33dfe6db6f4e847d347377847a4584bc7457a434f2401dfef3abdb7c2f5bbc83  orchestrator/SKILL.md
+- 2e659e3f400b082d2710186728d1c0f44270bc0c06e2f1ed3f2d4803ca9bd01d  executor/SKILL.md
+- 79329473572911321a792738c24549657e6131ccbc38c649288c99572dc21b53  gate-concierge/SKILL.md
+- cb45abb37fa81e9b1cab0ef3ab84f5d4a1061a498d1e2916f6160d594497c4f6  mastermind/SKILL.md
+- 4555d66c3100434ed68ae042ecce8c074973185ad5654fe4b9a8327eaaf9f6f1  demo-studio/SKILL.md
+- ca4b8ce8c3369aa37d77a37e672088254191e4002b17ae4a7638b55e749621dc  prompts/INVOKE_ORCHESTRATOR.md
+- f563fe1aada2ec28ec4f5fe56937b857e475659bfe9ae5d776506c05131e26cf  prompts/INVOKE_GATE_CONCIERGE.md
+- 144f3068a8b63ac4981688efad7ee77d6f10d2288da5bb0446f21c92a001679c  prompts/INVOKE_DEMO_STUDIO.md
+- 2d6b2e55134a9c8dd7a0c06597831635afdf1e7fb9930e3da9930e8d7121c090  references/faucets/README.md
+
+- ## What this is
+- ## Boot (before any task)
+- ## The build loop
+- ## When a task fails (you are the mastermind now)
+- ## Mid-build regeneration
+- ## When the build is green (the hand-off you owe the user)
+- ## Parallelism (optional)
+- ## What you do NOT need in this mode
+- ## Boundaries
+
+Stage receipts: role/boot: 0b785d6196b7, exact kickoff at P1/build/orchestrator-kickoff.txt, SHA-pinned original kit, full DAG, all three current stack blocks and fresh harmless routing probe preceding task dispatch. Build loop: each task proof below, retested from independent and canonical clones, original plan literals and declared scope checked. Failure handling/regeneration: not invoked, no failed acceptance or changed plan (planned red checks are not regressions). Green handoff: actual npm start and real browser/keyboard exercise, all fixture IDs, captured label, independent current live check, 15 deterministic tests and exact README stamp/heading order. Parallelism: different ready disjoint T7/T8 workspaces at the same exact base, serialized verification and landing before T9. External kernel not used. Boundaries: private local only; no demo started, external writes, licence, login or submission. Human tail ledger #6–8. Original manifest is the immutable architect projection; main commit subjects are the completion ledger.
+
+- 7/9 a82971d467893b4942120afd37a8e8b2516f0b7f test: prove the money shot in isolated headless Chromium :: PASS browser :: worker patch c816729b463ba37f4be9492fa3bcc825646b3fb579a72dc7184782343e04c0b1 :: canonical stdout 76c0dcf63978de341bec205f824d39f93278ef8a099d31fa86f7686d91f92ab2
+- 8/9 3249d825567e2e803ad747d1173d5df760993590 test: record actual in-app Testnet or honest capture fallback :: PASS live-attempt receipt :: worker patch ec43f34a1ad7ceb218a8d817497233d8349d4076c67f51e30b3591ce202e81ae :: canonical stdout 5d67d69fc201f53c1edffa79710af8c489ed07e8b725a76ffdcf1f4ffb7b7298
+- 9/9 2603594a0f1f89d86ad74ce926d307a9ccdbd674 docs: give judges the exact local run and source evidence :: PASS :: worker patch 8f269ef0cd8c7db5a7bc886efc4adb62af0e63d83663a2fa57a05a37085d005f :: canonical stdout c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431
+
+Canonical Task 8 output: LIVE: all three verified public Testnet responses matched the fixed sample (3032 ms).
+
+Integrated evidence: P1/build/ep5/integration.stdout (15 tests; real npm start; narrow evidence). Entry-point receipts: P1/build/ep5/entry/{npm-start.stdout,visual.stdout}, with genuine scrolled PNGs separately from product screenshots. Original screenshot hashes/dimensions: docs/evidence/browser/receipt.json; private copy P1/build/ep5/browser-evidence/SHA256SUMS. All three tested PNGs regenerated identically in independent and canonical checkouts. No app-generated transactions; deterministic mock source tests are not live reads.
