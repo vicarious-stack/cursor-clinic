@@ -26,6 +26,7 @@ Exact-tip independent end-of-build audit and, only on PASS, hub verification and
 DoraHacks login absent and no eligible entrant identity bound: no automatic form fill or submission. Full-history private material and unresolved third-party/public license rights must be cleared before any disclosure; no public release. No cloud native/extension access established, and none is needed for the build.
 
 ## Decisions
+- E5 audit correction D1: the first nine-task candidate did pass every functional check, but the general packaging helper did not enforce literal equality for README, and lead’s full README diff review followed its provisional transport import. Do not call that import the final substantive review and do not backdate it. Fresh correction F1 staged the original worker patch from the literal pre-T9 input bundle, left it uncommitted and verified the signed-off, unchanged README bytes, gate, full diff, links and placeholders before explicitly accepting them. No product or architectural change. See P1/build/ep5/fix1/.
 - E5 source distinction: desktop/mobile browser acceptance uses captured Testnet responses and a simulated stop. Explicit live verification is a separate real app request. LIVE: all three verified public Testnet responses matched the fixed sample (3032 ms). This is not a production incident or an app-generated transfer.
 - Official narrow PNG shows part of the initial table and the comparison heading, not both results at once. The pinned-browser acceptance tests verify stacking/no horizontal overflow; the supplemental real 360px check deliberately scrolls to each first result and confirms it is visible. Keep all named deferred README assets untouched until their authorized closing pass.
 - Nonblocking routing degradation: configured pin not effective attestation. No outside or user actions by any executor. No speculative licensing or eligibility clearance.
@@ -60,6 +61,7 @@ KIT-SILENT: one open pool means no formal second track; hint is a build area onl
 DoraHacks submission: no account identity bound. Use a verified eligible account manually; never infer from the GitHub login.
 
 ## Timing
+- E5 21:49:48 UTC initial candidate; independent audit reproduced T6/7/8/9 (including 15/15, Chromium 141.0.7390.0, actual LIVE 2567 ms) and flagged D1 at ~21:52 UTC. 21:52:26 staged original T9 on standalone pre-T9 main, exact gate passed, complete prospective diff/literal checked; 2026-12-22T21:52:40Z substantive reacceptance before this runsheet-only corrective commit. Original T9 timestamp below denotes provisional transport acceptance only. No product change, missed gate timing not silently rewritten. New independent exact-tip review required.
 
 - P1E5 start ~21:43 UTC after private hub receipt, fresh stack and no-op routing probe complete at 21:44:35 UTC before task dispatch.
 - Task 7: first worker red 2026-12-22T21:45:00.346172+00:00; independently reapplied and retested from 2026-12-22T21:46:07+00:00; final canonical gate 2026-12-22T21:47:36+00:00; accepted 2026-12-22T21:47:36+00:00. Gate wait includes isolated npm acquisition where applicable. One worker attempt, no product retry.
@@ -403,3 +405,16 @@ Stage receipts: role/boot: 0b785d6196b7, exact kickoff at P1/build/orchestrator-
 Canonical Task 8 output: LIVE: all three verified public Testnet responses matched the fixed sample (3032 ms).
 
 Integrated evidence: P1/build/ep5/integration.stdout (15 tests; real npm start; narrow evidence). Entry-point receipts: P1/build/ep5/entry/{npm-start.stdout,visual.stdout}, with genuine scrolled PNGs separately from product screenshots. Original screenshot hashes/dimensions: docs/evidence/browser/receipt.json; private copy P1/build/ep5/browser-evidence/SHA256SUMS. All three tested PNGs regenerated identically in independent and canonical checkouts. No app-generated transactions; deterministic mock source tests are not live reads.
+
+### E5 audit correction: staged README reacceptance
+
+Initial candidate bf42d89e19de686c46c47cddce418146b5d56268 was not accepted for transport. D1: literal README and semantic diff review followed the original provisional git-am; see orchestrator/SKILL.md lines 125–132 and LEAD §§0d, 0g. The current acceptance cures the ordering for unchanged product bytes, not the historical chronology. In an independent checkout at original T9 input 3249d825567e2e803ad747d1173d5df760993590 (not the landed README), applied the original worker patch with git apply --index --3way, verified only README.md staged, whitespace clean; ran original schema from signed-off manifest → PASS (exit 0). Compared the entire uncommitted blob to approved plan, all three fixed URLs, transaction links, launcher, scope disclaimer, no-license statement and both named pending assets. Lead read the entire prospective diff before substantive reacceptance at 2026-12-22T21:52:40Z; README Git blob ebf1577a718c73a4fc23fc63741e5066852fcd8c / SHA256 be918bfb5cf1adf166f1a1908bd3e328fdf8839c9fe05c441f6e810f9b40b81d, unchanged before and after. No user or GitHub action.
+- P1/build/ep5/fix1/start SHA256 d067f41b445063ea1682ec3fca1d61b601d6d7a10de107b633b797c672722dce
+- P1/build/ep5/fix1/staged-paths SHA256 d0919d5bb7576d4b1a495856f1e561985d1063a8e22c74dfb90a5267c165331d
+- P1/build/ep5/fix1/staged.diff SHA256 b6df2a6a3005edbb324c33fc52be24656839597fd399adea7380c3214010bc33
+- P1/build/ep5/fix1/gate.stdout SHA256 c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431
+- P1/build/ep5/fix1/gate.exit SHA256 9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa
+- P1/build/ep5/fix1/scope-literal-links.txt SHA256 2ce3fe9788262122d5651434deee669a77fd71cfd3253a1d7bf374b205618db4
+- P1/build/ep5/fix1/checks-end SHA256 d067f41b445063ea1682ec3fca1d61b601d6d7a10de107b633b797c672722dce
+- P1/build/ep5/fix1/accepted-utc SHA256 f10b8516d4ad34c531a966488006ba9f8527e6e5c7c7d9bab63bca9ef7f2c605
+- P1/build/ep5/fix1/lead-acceptance.txt SHA256 dcf4f5ef6e8a6b9d0aff65391f7196d7fb0f3435c176f491efbb8ccb26f70327
