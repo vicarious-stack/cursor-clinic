@@ -17,10 +17,10 @@ One open pool. Developer tooling / operations hint, sponsor depth Stellar core. 
 
 ## Step status
 0a: done by pack reuse, docs/resources/2026-12-16-stellar-hacks-full-orbit/INDEX.md plus event/tracks/sponsor docs. Within 7 days of pack date. Original pack is preserved as supplied, not presented as fresh extraction. Platform live count is current in hub, pack counts historical.
-0: in progress; private canonical bootstrap push confirmed, producer and independent review required. 1, 2, 2.5, 3: pending. Requested gpt-6.2-astra xhigh; resolved model not independently verifiable.
+0: locally committed candidate, `docs/idea-forge/2026-12-22-cursor-clinic-brief.md`; independently approved. Local baton checks pass; independent conformance audit and canonical push/rename pending. 1, 2, 2.5, 3: pending. Requested gpt-6.2-astra xhigh; resolved model not independently verifiable.
 
 ## Next action
-Lead: dispatch fresh idea-forge producer on bootstrap plus tollgate, then obtain independent review and audit.
+Lead: obtain independent conformance audit, then return the bundle to hub for a fast-forward push, private repo rename and exact remote main verification before Step 1.
 
 ## Open blockers
 DoraHacks login absent at intake. No automatic submission; later manual account/eligible entry required. No cloud native/extension access established.
@@ -29,12 +29,25 @@ DoraHacks login absent at intake. No automatic submission; later manual account/
 No given repo and matching event pack → reuse Step 0a, start 0. Organizer: Stellar Hacks on behalf of SDF.
 ADAPTER-GAP: exact original kit zip replaces remote-linked checkout (user forbids mid-run mixing); hub moves GitHub operations through verified desktop Route A; same cloud host but isolated checkouts for workers. No user-level environment or secrets. Model routing unverified, recorded only as requested.
 KIT-SILENT: one open pool means no formal second track; hint is a build area only.
+- Intake: $0, safe-feasible, Testnet read-only, TypeScript and default autonomous pool confirmed. Six-day-old matching pack reused full. No user input required.
+- Divergence: three isolated lens passes (documented no-spawn fallback), eight originals apiece; 24 originals + nine high-cliché rewrites, 14/33 low typicality. Three externally blocked choices knocked out before 30 shuffled survivors passed to two independent blind judges; no axis discrepancy reached 2. Both used the frozen event mapping (35 buildability, 20 story, 25 fit, 20 novelty). Top-five pairwise evidence and primary-source checks saved at hub. No original judge results overwritten.
+- Convergence: first and only follow-up head-to-head had no decisive win. Actual read-only Testnet source observations strengthened the feasibility check without becoming implementation evidence. Second verdict fed into existing WOW scores. Pressure-tested top three; none blocked by identity, a paid provider or external writes. Highest fallback alternatives tied at 440 and buildability 5; residual tie resolved under LEAD §7 in favor of the bounded Cursor Clinic operation trace, which avoids needing authoritative whole-ledger inventory. Distinct from reconciling export rows; no decisive novelty win or working app claimed.
+- Framing: first-round cold reader passed. Independent panel objections: no running product (a build gate, not demonstrated infeasibility); mechanism already documented (no decisive novelty claim); narrow onboarding use (no incident-diagnosis or adoption claim); precision/provenance (exact string IDs and explicit live/capture labels, with runtime verification downstream). Reapplied external-blocker gate after panel, observed three public reads of a closed ledger. Name, hook, one-liner, problem and visible source-linked before/action/after checked; concise Why it wins field states constrained teaching distinction and known weakness rather than implying the comparative gate passed. No policy guarantee or complete comparison outside the fixed example.
+- Approver: independently checked the actual committed brief against locked fields 1,3–6,12,14, criteria, and source scope before conformance review. Question: exactly two must-haves? Answer: 2–3 under idea-forge Step 4, so the third provenance/labeling must-have is valid.
+- ADAPTER-GAP: lead resumed from exact kit and latest supplied boot bundle after runtime reset; independent workers reviewed then producer returned the brief by patch. Hosted leaf routing unresolved (inherit); the harness has shared cloud storage but stages use separate scratch checkouts. Neither producer nor lead pushed.
+- Calendar fit (guide review after confirmed local baton): dated event deadline 2026-12-29 20:00 UTC is more than 6 days away; P1 hard deadline is unchanged 2026-12-22 22:54:15 UTC. One local read-only page, two saved positions, single comparison and recording, no financial/deployment/sign-in dependencies to build locally, are proportionate to roughly 2 h 30 min remaining. Publishing / submission are distinct; blocked DoraHacks identity remains parked. Do not alter the brief or claim that public access or recording is already green.
 
 ## Parked
 DoraHacks submission: no account identity bound. Use a verified eligible account manually; never infer from the GitHub login.
 
 ## Timing
 2026-12-22 19:54:15 UTC: P1 clock/boot started; fixed deadline 22:54:15 UTC. 19:55 UTC: local contract, imported pack, bootstrap bundle handed to hub; waiting for private remote receipt. 2026-12-22T19:56:38Z: local campaign tollgate checks complete; waiting is counted.
+- 19:57–20:00 UTC: confirm event inputs, three lens passes, cliché/bolder pass and knockout; draft staged for blind review.
+- 20:00–20:06 UTC: two blind tables and pairwise check finalized; continuity restored after lead state unavailable. Remote clock not reset.
+- 20:06–20:12 UTC: five bounded prior-art comparisons, first vector and independent head-to-head, and one bounded return to held field (no fresh generation).
+- 20:15–20:17 UTC: resumed lead verified exact bundle and read receipts; received independent retry verdict; three $0 Testnet cursor reads and top-three pressure test, selected fallback.
+- 20:17–20:19 UTC: first cold-reader round and independent judge panel, then reprised blocker check from observed GET evidence.
+- 2026-12-22 20:22:24 UTC: producer patch applied and independently approved; local baton verification. Auditor pending, canonical push/rename pending.
 
 ## Kit read receipts
 Kit zip SHA-256: 078fe5210408eec74dc3e538accedeb1aca71a431106fc46a57fb4318461ddb8.
@@ -56,9 +69,24 @@ Kit zip SHA-256: 078fe5210408eec74dc3e538accedeb1aca71a431106fc46a57fb4318461ddb
 - 46c0691dc34734b0c33bb4b2e81b09042b2e60fa204ad9ba378a6a3e467fcc1b  references/idea-forge-framing.md
 - e097a79e60273344d68b10de8f9811cbfd082df22f41303f9914dd2caebc7a25  prompts/INVOKE_IDEA_FORGE.md
 
-### Verbatim ordered headings for the pending step
-- [ ] Step 1 — Elicit the inputs (before generating anything)
-- [ ] Step 2 — Diverge (quantity and variety first, no filtering)
-- [ ] Step 3 — Converge on the external rubric (never on preference)
-- [ ] Step 3.5 — Framing pass (before writing the brief)
+- c9ac2b5cd47b17331ec7cc210cd84d046ba18d8cf184103a9b38040415b32da9  prompts/INVOKE_ARCHITECT.md
+- f9caaab61ff7701d46202233454090eee1bf535b835b1a7f86e4e55a29fb93ff  architect/SKILL.md
+
+External campaign handoff evidence receipts (unchanged originals in hub storage, not new repo artifacts):
+- 36f753ca9aebd34dba6f9954cec94e2dca4e36acc94b090a90551114a166336b  idea-return/framing/local-baton-gate.txt
+- f5affc754ca6438a5dea872940bb0981a24a1d1d51e03b1f60f07ed33e47ae66  idea-return/framing/architect-kickoff.txt
+- d790130a224a9dbfcde22efcee7f23f035c0be2a17d0b154488cdc04866e0970  idea-return/framing/approver.md
+- 2d18ce213562dae4994d97e4bedf2416b3e8605a2c25e7a989fb6f6972055431  idea-return/framing/pressure-after-panel.md
+- 55a18b2c0c3c31f0631af088d7d10b0b2d1350da0168450b8ba54df3772e2191  idea-return/pressure-evidence/cursor-clinic-source.json
+
+### Verbatim ordered headings for Step 0
+- [x] Step 1 — Elicit the inputs (before generating anything)
+  - Output: confirmed packed facts + locked contract, kickoff-start receipt.
+- [x] Step 2 — Diverge (quantity and variety first, no filtering)
+  - Output: frozen whole field plus blind judge copy.
+- [x] Step 3 — Converge on the external rubric (never on preference)
+  - Output: independent tables, bounded prior art and head-to-head/pressure evidence, selected one fallback.
+- [x] Step 3.5 — Framing pass (before writing the brief)
+  - Output: cold-reader round 1, judge-panel objections and handled/residual weaknesses.
 - [ ] Step 4 — Commit to one brief and hand off to the architect
+  - Output: local brief commit and exact kickoff; hub push/rename verification pending; not yet a passed step.
