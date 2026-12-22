@@ -127,7 +127,7 @@
       Expected: package-lock.json is created, npm ci exits 0, and no lifecycle scripts run.
 
 - [ ] **Step 8: Prove clean build/toolchain**
-      Run: `npm test && node node_modules/typescript/bin/tsc --version && printf 'PASS tooling\n'`
+      Run: `npm ci --cache .npm-cache --ignore-scripts --no-audit --no-fund && npm test && node node_modules/typescript/bin/tsc --version && printf 'PASS tooling\n'`
       Expected: PASS tooling
       Verification details: TAP reports `strict build and exact toolchain pins`, compiler prints `Version 5.9.3`, last stdout line `PASS tooling`.
 
@@ -419,7 +419,7 @@
       ```
 
 - [ ] **Step 5: Prove validated capture/source shape**
-      Run: `npm run build && node --test dist/tests/sample.test.js && printf 'PASS capture\n'`
+      Run: `npm ci --cache .npm-cache --ignore-scripts --no-audit --no-fund && npm run build && node --test dist/tests/sample.test.js && printf 'PASS capture\n'`
       Expected: PASS capture
       Verification details: both capture tests pass and last stdout line is `PASS capture`.
 
@@ -527,7 +527,7 @@
       ```
 
 - [ ] **Step 4: Prove the exact replay behavior**
-      Run: `npm run build && node --test dist/tests/replay.test.js && printf 'PASS replay\n'`
+      Run: `npm ci --cache .npm-cache --ignore-scripts --no-audit --no-fund && npm run build && node --test dist/tests/replay.test.js && printf 'PASS replay\n'`
       Expected: PASS replay
       Verification details: both model tests succeed and last stdout line is `PASS replay`.
 
@@ -719,7 +719,7 @@
       ```
 
 - [ ] **Step 4: Prove deterministic source behavior without a live GET**
-      Run: `npm run build && node --test dist/tests/source.test.js && printf 'PASS source\n'`
+      Run: `npm ci --cache .npm-cache --ignore-scripts --no-audit --no-fund && npm run build && node --test dist/tests/source.test.js && printf 'PASS source\n'`
       Expected: PASS source
       Verification details: five source tests succeed, including the mocked deadline, and last stdout line is `PASS source`.
 
@@ -886,7 +886,7 @@
       ```
 
 - [ ] **Step 4: Prove view scenarios and escaping**
-      Run: `npm run build && node --test dist/tests/view.test.js && printf 'PASS view\n'`
+      Run: `npm ci --cache .npm-cache --ignore-scripts --no-audit --no-fund && npm run build && node --test dist/tests/view.test.js && printf 'PASS view\n'`
       Expected: PASS view
       Verification details: two view tests succeed and last stdout line is `PASS view`.
 
@@ -1155,7 +1155,7 @@
       ```
 
 - [ ] **Step 6: Prove real local HTTP and all deterministic scenarios**
-      Run: `npm test && printf 'PASS HTTP\n'`
+      Run: `npm ci --cache .npm-cache --ignore-scripts --no-audit --no-fund && npm test && printf 'PASS HTTP\n'`
       Expected: PASS HTTP
       Verification details: fifteen deterministic tests pass (tooling 1 + capture 2 + replay 2 + source 5 + view 2 + HTTP 3); HTTP results include the missing/invalid fixture case; last stdout line `PASS HTTP`.
 
@@ -1169,6 +1169,10 @@
 
 **Files:**
 - Create: `scripts/browser-proof.mjs`
+- Create: `docs/evidence/browser/cursor-clinic-before.png`
+- Create: `docs/evidence/browser/cursor-clinic-compare.png`
+- Create: `docs/evidence/browser/cursor-clinic-narrow.png`
+- Create: `docs/evidence/browser/receipt.json`
 
 **Depends on:** Task 1, Task 6
 **Effort:** medium
@@ -1180,12 +1184,13 @@
       Expected: FAIL — MODULE_NOT_FOUND for scripts/browser-proof.mjs.
 
 - [ ] **Step 2: Create `scripts/browser-proof.mjs`**
-      Upstream interfaces: `npm run build -> dist/`; `npm start -> http://127.0.0.1:4173/` invokes `node dist/src/start.js`, which prints `Cursor Clinic: http://127.0.0.1:4173/` only after binding. The QA script starts that exact built entrypoint and takes screenshots only from real Chromium on loopback.
+      Upstream interfaces: `npm run build -> dist/`; `npm start -> http://127.0.0.1:4173/` invokes `node dist/src/start.js`, which prints `Cursor Clinic: http://127.0.0.1:4173/` only after binding. The QA script starts that exact built entrypoint and takes screenshots only from real Chromium on loopback. Its four declared evidence paths are generated outputs, all from this gate; never pre-create substitutes. Keep them in the passing task commit with the script so the lead and closing pass can verify the comparison image after the worktree is discarded.
       ```js
       import assert from "node:assert/strict";
       import { spawn } from "node:child_process";
+      import { createHash } from "node:crypto";
       import { once } from "node:events";
-      import { mkdir, readFile } from "node:fs/promises";
+      import { mkdir, readFile, writeFile } from "node:fs/promises";
       import { createRequire } from "node:module";
       import { tmpdir } from "node:os";
       import { isAbsolute, join, sep } from "node:path";
@@ -1220,13 +1225,19 @@
         });
         app.stderr.resume();
       });
+      const evidence = "docs/evidence/browser";
+      const shots = [
+        { name: "cursor-clinic-before.png", width: 1280, height: 900 },
+        { name: "cursor-clinic-compare.png", width: 1280, height: 900 },
+        { name: "cursor-clinic-narrow.png", width: 360, height: 780 }
+      ];
       let browser;
       try {
         await ready;
         browser = await chromium.launch({ executablePath, args: chrome.args });
         assert.match(browser.version(), /^141\./);
         console.log("Chromium version:", browser.version());
-        const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+        const page = await browser.newPage({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1 });
         const egress = [];
         const pageErrors = [];
         page.on("pageerror", (error) => pageErrors.push(error.message));
@@ -1243,8 +1254,8 @@
         assert.equal(await page.getByRole("table", { name: "Initial window" }).getByRole("row").count(), 9);
         assert.equal(await page.locator("dd").nth(0).innerText(), "27441228953952257");
         assert.equal(await page.locator("dd").nth(1).innerText(), "27441228953956353");
-        await mkdir(".qa-output", { recursive: true });
-        await page.screenshot({ path: ".qa-output/cursor-clinic-before.png" });
+        await mkdir(evidence, { recursive: true });
+        await page.screenshot({ path: join(evidence, shots[0].name) });
 
         const resume = page.getByRole("button", { name: "Resume both" });
         await page.keyboard.press("Tab");
@@ -1284,7 +1295,7 @@
         const left = await older.boundingBox();
         const right = await current.boundingBox();
         assert.ok(left && right && left.x + left.width < right.x && Math.abs(left.y - right.y) <= 1);
-        await page.screenshot({ path: ".qa-output/cursor-clinic-compare.png" });
+        await page.screenshot({ path: join(evidence, shots[1].name) });
 
         await page.setViewportSize({ width: 360, height: 780 });
         const upper = await older.boundingBox();
@@ -1293,9 +1304,25 @@
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
         assert.equal(await olderRows.first().locator("code").innerText(), "27441228953956353");
         assert.equal(await currentRows.first().locator("code").innerText(), "27441228953956354");
-        await page.screenshot({ path: ".qa-output/cursor-clinic-narrow.png" });
+        await page.screenshot({ path: join(evidence, shots[2].name) });
         assert.deepEqual(pageErrors, []);
         assert.deepEqual(egress, []);
+        const files = [];
+        for (const { name, width, height } of shots) {
+          const bytes = await readFile(join(evidence, name));
+          assert.ok(bytes.length > 32, "screenshot must not be empty");
+          assert.equal(bytes.subarray(0, 8).toString("hex"), "89504e470d0a1a0a");
+          assert.equal(bytes.subarray(12, 16).toString("ascii"), "IHDR");
+          assert.equal(bytes.readUInt32BE(16), width);
+          assert.equal(bytes.readUInt32BE(20), height);
+          files.push({ name, width, height, sha256: createHash("sha256").update(bytes).digest("hex") });
+        }
+        await writeFile(join(evidence, "receipt.json"), JSON.stringify({
+          chromium: browser.version(),
+          source: "Captured Testnet responses",
+          result: "27441228953956353 repeated; 27441228953956354 first after the last-completed save",
+          files
+        }, null, 2) + "\n");
         console.log("PASS browser");
       } finally {
         try { await browser?.close(); } finally {
@@ -1310,12 +1337,12 @@
 
 - [ ] **Step 3: Run exact QA tooling and require the built browser proof**
       Use a fresh Linux private directory for both npm and Chromium; do not use the broken system Chromium wrapper or shared /tmp/chromium. Do not open the explicit live route for this deterministic proof.
-      Run: `npm run build && qa_root=$(mktemp -d) && trap 'rm -rf -- "$qa_root"' EXIT && mkdir -m 700 "$qa_root/browser-tmp" && npm install --prefix "$qa_root" --cache "$qa_root/cache" --no-save --no-audit --no-fund --ignore-scripts --fetch-retries=0 --fetch-timeout=15000 playwright-core@1.56.1 @sparticuz/chromium@141.0.0 && QA_ROOT="$qa_root" TMPDIR="$qa_root/browser-tmp" node scripts/browser-proof.mjs`
+      Run: `npm ci --cache .npm-cache --ignore-scripts --no-audit --no-fund && npm run build && qa_root=$(mktemp -d) && trap 'rm -rf -- "$qa_root"' EXIT && mkdir -m 700 "$qa_root/browser-tmp" && npm install --prefix "$qa_root" --cache "$qa_root/cache" --no-save --no-audit --no-fund --ignore-scripts --fetch-retries=0 --fetch-timeout=15000 playwright-core@1.56.1 @sparticuz/chromium@141.0.0 && QA_ROOT="$qa_root" TMPDIR="$qa_root/browser-tmp" node scripts/browser-proof.mjs`
       Expected: PASS browser
-      Verification details: prints Chromium major 141 and last stdout line `PASS browser`; genuine screenshots saved to ignored .qa-output/cursor-clinic-before.png, .qa-output/cursor-clinic-compare.png and .qa-output/cursor-clinic-narrow.png. If a real browser cannot run, this gate is not passed; report the failure rather than substituting HTML checks.
+      Verification details: prints Chromium major 141 and last stdout line `PASS browser`; all three genuine PNGs are saved at the declared docs/evidence/browser paths and validated for PNG header/dimensions; receipt.json records browser, captured provenance, exact result and SHA-256 for all three images. If a real browser cannot run, this gate is not passed; report the failure rather than substituting HTML checks.
 
 - [ ] **Step 4: Commit (orchestrator-performed; executor skips)**
-      The orchestrator re-runs the gate and scope-checks the declared paths.
+      The orchestrator re-runs the gate and commits exactly the scoped script, three generated PNGs and receipt. Preserve the exact gate-generated evidence in the task commit (retain binary diffs in any patch transfer); no unverified or placeholder media.
       Message: `test: prove the money shot in isolated headless Chromium`
 
 ---
@@ -1397,7 +1424,7 @@
 
 - [ ] **Step 3: Observe the actual in-app live outcome, without making Horizon a deterministic-test dependency**
       Compatible hosts already configured for a standard HTTP proxy may opt into Node's native transport flag; keep normal TLS validation and never print values. Checking whether Node supports the flag prints neither proxy variables nor credentials. The read script makes only the captured request and the explicit live comparison request to the app; the app itself makes zero external reads for captured and at most three for live.
-      Run: `npm run build && if node --help | grep -- '--use-env-proxy' >/dev/null; then node --use-env-proxy scripts/live-proof.mjs; else node scripts/live-proof.mjs; fi`
+      Run: `npm ci --cache .npm-cache --ignore-scripts --no-audit --no-fund && npm run build && if node --help | grep -- '--use-env-proxy' >/dev/null; then node --use-env-proxy scripts/live-proof.mjs; else node scripts/live-proof.mjs; fi`
       Expected: PASS live-attempt receipt
       Verification details: real app prints exactly one outcome prefixed `LIVE:` or `CAPTURE FALLBACK:` and ends with `PASS live-attempt receipt`. The latter outcome is a recorded unavailable/mismatching live proof, never a live result. Preserve the outcome and elapsed time. Do not treat this as proof of event eligibility, an app-generated transaction or permission to publish.
 
