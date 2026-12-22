@@ -1,0 +1,40 @@
+:root {
+  color-scheme: light;
+  background: #e9f0f5;
+  color: #17324b;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(100% - 2rem, 74rem); margin: 1.5rem auto; }
+header, section, footer { background: #fff; padding: clamp(.85rem, 2vw, 1.5rem); margin-bottom: 1rem; border-radius: .75rem; }
+h1, h2, h3, p { margin: 0 0 .7rem; }
+h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.05; }
+.eyebrow { font-size: .78rem; font-weight: 750; letter-spacing: .09em; color: #365b77; }
+.provenance, .marker { font-weight: 750; color: #143d37; background: #ddf3eb; border-radius: .3rem; padding: .15rem .4rem; }
+.provenance { display: inline-block; }
+.marker { display: block; margin-top: .3rem; width: fit-content; }
+.result { background: #eaf1ff; padding: .75rem; border-left: .25rem solid #284f90; }
+.cursors, .branches { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+.cursors div, .branches article { min-width: 0; border: 1px solid #a3b7c7; padding: .65rem; border-radius: .45rem; }
+dt { font-weight: 700; }
+dd { margin-inline-start: 0; }
+code { overflow-wrap: anywhere; font-size: .93em; }
+button { background: #194d86; color: #fff; border: 0; border-radius: .4rem; font: inherit; font-weight: 750; padding: .55rem 1rem; cursor: pointer; }
+form { margin: .85rem 0; }
+a { color: #174d88; text-underline-offset: .15em; overflow-wrap: anywhere; }
+:focus-visible, #comparison:focus { outline: .2rem solid #aa4110; outline-offset: .2rem; }
+table { border-collapse: collapse; table-layout: fixed; width: 100%; margin-bottom: .75rem; }
+caption { text-align: left; font-weight: 750; margin-bottom: .25rem; }
+th, td { border-bottom: 1px solid #d4dee7; text-align: left; vertical-align: top; padding: .35rem; overflow-wrap: anywhere; }
+thead { background: #f0f4f8; }
+th:first-child { width: 32%; }
+td:nth-child(2), th:nth-child(2) { width: 22%; }
+.sources, .actions { margin: .7rem 0; }
+#comparison { scroll-margin-top: .5rem; }
+@media (max-width: 48rem) {
+  main { width: calc(100% - 1rem); margin-top: .5rem; }
+  .branches, .cursors { grid-template-columns: minmax(0, 1fr); }
+  th, td { padding: .25rem; }
+}
