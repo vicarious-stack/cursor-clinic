@@ -250,3 +250,20 @@ orchestrator:
 - ## Boundaries
 
 State: concierge Stage 1 inventory → nine ungated manifest tasks plus implicit needs; Stage 2 tiers and passes → ledger; Stage 3 ledger prepared and committed; Stage 4 not triggered (no required day-one gates). Orchestrator boot → DAG and stack receipts. Build loop, green handoff, UI checks not yet done. Requested lead model gpt-6.2-astra/xhigh; effective service-side ID unverifiable. Existing Routing row 18 degraded; first task fast/low, requested campaign binding; top seats follow kit routing where supported, otherwise reported inherit. Worker isolation via own bundle clone, with lead verifying staged changes; executor does not author the final lead commit.
+
+### P1E3 preflight correction and audit record
+
+**Timing, retrial 1**: 21:13 UTC independent review returned DEVIATIONS (stale report cells, ambiguous portal/tool plans, missing chronology). 21:14:12–21:14:16 UTC freshly repeated the no-outward-action concierge preflight using the exact authored invocation; no backdating. See ordered external evidence below.
+
+1. Concierge Stage 1: card FIRST: inert about:blank Playwright cloud adapter, scope-only checks on ungranted native/inbox/wallet, separate-shell ignored marker and cleanup. Verified architecture ancestry and hub receipt; read all source batons and blocking items after the card. Content and flags identified 0 gated tasks out of 9 and eight implicit rows.
+2. Stage 2: classified those eight rows by tier and pass. No day-one external dependency.
+3. Stage 3: corrected and committed the single ledger with named tools and identity checks; private push/remote verification reserved for hub following independent PASS. Presentation is this lead’s private handoff, in lieu of direct user notification per field 15.
+4. Stage 4: not invoked; no day-one gate applies.
+5. Orchestrator Boot: existing canonical inputs → matching 9 task/21 dependency DAG and direct producer-signature checks → three exact stack commands and routing (degraded; configured model/effort are not attested effective values). No task dispatched or product test run.
+
+**Decision**: use an isolated local Playwright Chromium instance on about:blank strictly for row 5, not evidence of portal/extension access; the five project-stack rows still use version queries only. Keep named closing gates blocked. No user refusal implied by an inapplicable need.
+
+- P1/build/preflight-kickoff.txt SHA256 413efb0d9975c7f8a7eed23aa2233be521daacf3c9f877b00495800b75ad74e3
+- P1/build/orchestrator-kickoff.txt SHA256 1f56d9599d5febdef980f44deac4c6c14aec8c64bf534c39ad24d92c19149c14
+- P1/build/preflight-repeat.txt SHA256 a07f6afe28f300be5e3f803365f5a29d6a3339f0fb219230ce9d3301206f94c1
+- P1/build/preflight-audit.md SHA256 ee257d49191af53384ace181b3baa82b5ac37e60d93b21e0fa0f7f0504874fe4
