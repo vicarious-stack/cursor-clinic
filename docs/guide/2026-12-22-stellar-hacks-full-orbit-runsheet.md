@@ -17,10 +17,10 @@ One open pool. Developer tooling / operations hint, sponsor depth Stellar core. 
 
 ## Step status
 0a: done by pack reuse, docs/resources/2026-12-16-stellar-hacks-full-orbit/INDEX.md plus event/tracks/sponsor docs. Within 7 days of pack date. Original pack is preserved as supplied, not presented as fresh extraction. Platform live count is current in hub, pack counts historical.
-0: complete. The independently approved/re-audited brief was pushed and renamed privately on the exact hub-verified canonical tip; the framing report and architect kickoff were released. Step 1: all local artifacts and six mechanical checks complete; first independent pre-push audit found three deviations, all locally corrected; fresh exact-tip re-audit passed on 6a4d6e73. Hub verified canonical private main 9ecc36a415d5817fde2d3f55d1bbc4c9f23933cb at 21:09 UTC. Step 1 complete. Step 2 in progress: canonical preflight verified, 4/9 tasks locally committed with independent lead gate proof. Browser and live proof remain pending. No demo, public release or submission.
+0: complete. The independently approved/re-audited brief was pushed and renamed privately on the exact hub-verified canonical tip; the framing report and architect kickoff were released. Step 1: all local artifacts and six mechanical checks complete; first independent pre-push audit found three deviations, all locally corrected; fresh exact-tip re-audit passed on 6a4d6e73. Hub verified canonical private main 9ecc36a415d5817fde2d3f55d1bbc4c9f23933cb at 21:09 UTC. Step 1 complete. Step 2 in progress: canonical preflight verified, 5/9 tasks locally committed with independent lead gate proof. Browser and live proof remain pending. No demo, public release or submission.
 
 ## Next action
-Continue Step 2: Task 5 (accessible HTML). No public or portal operation.
+Continue Step 2: Task 6 (loopback app and CSS). No public or portal operation.
 
 ## Open blockers
 DoraHacks login absent and no eligible entrant identity bound: no automatic form fill or submission. Full-history private material and unresolved third-party/public license rights must be cleared before any disclosure; no public release. No cloud native/extension access established, and none is needed for the build.
@@ -55,6 +55,7 @@ KIT-SILENT: one open pool means no formal second track; hint is a build area onl
 DoraHacks submission: no account identity bound. Use a verified eligible account manually; never infer from the GitHub login.
 
 ## Timing
+- P1E4 Task 5: 21:27:19–21:29:03 UTC (packet to lead-confirmed main gate), worker red 21:28:01 / green 21:28:18; includes worker, pinned dependency restore, dual lead verification and review. No task redispatch.
 - P1E4 Task 4: 21:25:06–21:27:19 UTC (packet to lead-confirmed main gate), worker red 21:26:12 / green 21:26:27; includes worker, pinned dependency restore, dual lead verification and review. No task redispatch.
 - P1E4 Task 3: 21:25:06–21:26:51 UTC (packet to lead-confirmed main gate), worker red 21:25:53 / green 21:26:13; includes worker, pinned dependency restore, dual lead verification and review. No task redispatch.
 - P1E4 Task 2: 21:23:13–21:25:06 UTC (packet to lead-confirmed main gate), worker red 21:23:58 / green 21:24:21; includes worker, pinned dependency restore, dual lead verification and review. No task redispatch.
@@ -329,3 +330,5 @@ Task 2 DONE on main at a6b0ec38eb1d180d791d783edcaa3cb977e52ce2. Requested plan 
 Task 3 DONE on main at 7e839f929cca3475f7e9e8cb73737c93cffce61f. Requested plan tier standard/medium; campaign dispatched gpt-6.2-astra/xhigh, effective resolution unavailable. Worker RESULT DONE, no question. Test-first nonzero → worker green → independent verifier → canonical main gate exit 0: PASS replay. Declared-only Files and full diff reviewed; required signatures checked. Receipt prefix P1/build/ep4/task-3/; worker.patch SHA256 d2cca19b60e030859f68cbdd6c2296c6debfe1f89ea9c857a779c18651b7a785; canonical-gate.stdout SHA256 0e96e674a8e9503c13da81b14ab887ae977ba5ae20e03ab164381395b2ae36a7.
 
 Task 4 DONE on main at 4325902838c7bab1d1df44e85cae8bcb382122b2. Requested plan tier top/high; campaign dispatched gpt-6.2-astra/xhigh, effective resolution unavailable. Worker RESULT DONE, no question. Test-first nonzero → worker green → independent verifier → canonical main gate exit 0: PASS source. Declared-only Files and full diff reviewed; required signatures checked. Receipt prefix P1/build/ep4/task-4/; worker.patch SHA256 20a4c75678633ed39cd0815a5ce1b7966f356e5150e4968086c360ba70e17f32; canonical-gate.stdout SHA256 267b767114e73a72a558fd8fb03b69a88e8260f54bcac7e31f83fca300bd5aa4.
+
+Task 5 DONE on main at 55446976f29706fbde85aab6e546ee95c4ac5499. Requested plan tier top/high; campaign dispatched gpt-6.2-astra/xhigh, effective resolution unavailable. Worker RESULT DONE, no question. Test-first nonzero → worker green → independent verifier → canonical main gate exit 0: PASS view. Declared-only Files and full diff reviewed; required signatures checked. Receipt prefix P1/build/ep4/task-5/; worker.patch SHA256 5a6d218ee0863b8b75deead650377172c04875049694a57b3e579924c30c66e4; canonical-gate.stdout SHA256 33f50f608843584ca48e33d3f59a024b1b28c9529189086704aa4e48a05d9d30.
