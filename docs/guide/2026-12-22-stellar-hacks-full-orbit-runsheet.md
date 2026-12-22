@@ -17,10 +17,10 @@ One open pool. Developer tooling / operations hint, sponsor depth Stellar core. 
 
 ## Step status
 0a: done by pack reuse, docs/resources/2026-12-16-stellar-hacks-full-orbit/INDEX.md plus event/tracks/sponsor docs. Within 7 days of pack date. Original pack is preserved as supplied, not presented as fresh extraction. Platform live count is current in hub, pack counts historical.
-0: complete. The independently approved/re-audited brief was pushed and renamed privately on the exact hub-verified canonical tip; the framing report and architect kickoff were released. Step 1: all local artifacts and six mechanical checks complete; first independent pre-push audit found three deviations, all locally corrected; exact-tip re-audit and verified canonical push pending. Steps 2, 2.5 and 3: pending. No product or submission claimed.
+0: complete. The independently approved/re-audited brief was pushed and renamed privately on the exact hub-verified canonical tip; the framing report and architect kickoff were released. Step 1: all local artifacts and six mechanical checks complete; first independent pre-push audit found three deviations, all locally corrected; fresh exact-tip re-audit passed on 6a4d6e73. Canonical private push and remote tip confirmation remain pending. Steps 2, 2.5 and 3: pending. No product or submission claimed.
 
 ## Next action
-Finish the independent re-audit of this exact corrected architect tip. After PASS, the hub alone fast-forwards private canonical main, verifies the exact main/visibility, then releases Step 2 with its stack re-probe and gate-concierge preflight. Build, media, publication and submission remain unverified. The current event portal login remains unavailable.
+The fresh independent pre-push re-audit passed the corrected artifacts. With this runsheet-only receipt verified, the hub alone fast-forwards private canonical main, verifies the exact main/visibility, then releases Step 2 with its stack re-probe and gate-concierge preflight. Build, media, publication and submission remain unverified. The current event portal login remains unavailable.
 
 ## Open blockers
 DoraHacks login absent at intake. No automatic submission; later manual account/eligible entry required. No cloud native/extension access established.
@@ -81,6 +81,8 @@ DoraHacks submission: no account identity bound. Use a verified eligible account
 - 20:54:44–20:58:56 UTC: fresh independent pre-push audit on 86c52d5a found three corrections (exact kickoff fixed text; checker must not install; verification HTTP loopback transport). The six original structural checks passed; local Step 1 did NOT pass conformance. Signed first report retained, no GitHub/Step 2 operation.
 - 20:56–20:59 UTC (overlapping first audit): verified the historical Step 0-emitted kickoff against immutable source with four named fields; prepared separately corrected exact text. An inert Node loopback-only connectivity probe verified explicit direct Agent behavior. 20:59–21:01: returned all three findings to the architect, re-ingested and re-confirmed contract/brief/resources and both deadlines, then applied the plan-and-tollgate-only correction at febe5875. Read-only tool checks returned Node v24.24.0/npm 11.21.3, TypeScript 5.9.3 and Chromium 141.0.7390.0 from already-provisioned exact packages; no installs were performed by those checks.
 - 21:01–21:02 UTC: §4 plan reviewer separately APPROVED exact new blob 5cbcc0d21a2ae3b6befe318a559b3bb2a8f72abd, confirming all other task bodies and every projected field unchanged. After signed approval, regenerated the entire manifest from the reviewed plan into scratch. Byte-exact cmp to tracked manifest: zero change, SHA-256 39a54c9d77f13cac7108ef84c150adbf63d27eaedcbb54ca618fac58de503571. All six Stage 4 validations and source-fixture bytes passed again. Lead separately verified final boot blocks without installs, repeated plan-manifest gate and scope checks. Re-audit requested on the full corrected local tip before a hub push.
+
+- 21:03–21:07 UTC: a different independent auditor rechecked the complete corrected private tip 6a4d6e73d80edaf620ae8f3f241a93634d32ecea against original kit lines, source docs/fixture, approval chronology, six mechanical checks, recreated manifest, and actual non-installing stack commands. PASS for local Step 1 pre-push conformance; all three prior deviations closed. Independent receipt SHA-256 39323de4fb2a274569951ba4749cd93b7720b321e865efb92ed064b5b41c0f1c. This final runsheet-only receipt does not change the audited spec, plan, manifest, draft, tollgate or proposals. Request a hub-only exact private fast-forward; canonical Step 1 has not yet closed.
 
 ## Kit read receipts
 Kit zip SHA-256: 078fe5210408eec74dc3e538accedeb1aca71a431106fc46a57fb4318461ddb8.
@@ -167,7 +169,8 @@ External campaign handoff evidence receipts (hub storage, not additional project
   - [x] docs/gates/submission-draft.md contains documented platform fields and only named public repo/video outputs deferred. docs/tollgate/2026-12-22-tollgate.md has boot-safe versioned stack probes, independently checked at architecture feasibility only.
   - [x] Local spec, plan, manifest, draft, runsheet and stack rows committed on main. No changed paths outside docs. Exact downstream kickoffs prepared privately from the kit: orchestrator-kickoff.txt; preflight-kickoff.txt. Do not launch until canonical baton is verified.
   - [x] First independent conformance audit returned three deviations; historical records, exact template correction/real re-ingest, corrected read-only stack checks, reviewed Task 8 transport and byte-identical regenerated manifest verified.
-  - [ ] Independent re-audit of this complete corrected tip; hub fast-forward, pushed main and private visibility verification pending. Under LEAD §§1, 5, 8 the hub alone can complete this last part. Keep the enclosing Stage 4 checkbox open until its canonical receipt.
+  - [x] Independent re-audit on corrected architecture tip 6a4d6e73d80edaf620ae8f3f241a93634d32ecea passed all checks and closed all three prior deviations; see signed receipt below.
+  - [ ] Hub fast-forward, pushed main and private visibility verification pending. Under LEAD §§1, 5, 8 the hub alone can complete this last part. Keep the enclosing Stage 4 checkbox open until its canonical receipt.
 
 ### Step 1 evidence receipts (private handoff files; not user-facing submission artifacts)
 - a580b4d4e0800b67c32043c7ca18e95ec50757c4e606a32ef730f48bdfe80b5d  worker-kickoff.txt
@@ -195,3 +198,4 @@ External campaign handoff evidence receipts (hub storage, not additional project
 - 79d80c2b5fa61a8c9e53b27cf0e6b01fd9271e736669ee2126011fa0e9763b02  audit-fix1-plan-review.md
 - 4a55f97238b7ff7f8d726ecf4fa4c6c0dd9b4ca63f03ffeae5e40bd0f3a5a2cb  audit-fix1-regeneration.txt
 - a62aed2114b54cff2f6b1ebfbfee1ce123485e768d5c6b6b1fcab9184b76be89  lead-audit-fix1-validation.txt
+- 39323de4fb2a274569951ba4749cd93b7720b321e865efb92ed064b5b41c0f1c  audit-2.md
