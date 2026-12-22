@@ -346,3 +346,8 @@ Additional declared-provider check: Owned npm start bound 127.0.0.1:4173. Direct
 ### P1E4 independent audit correction D1
 
 Original frozen candidate 47b4f8a05d104a58b26b9809be23e041eebf66c5, audit1-deviations.md SHA-256 691f0cfa9232147758c7e71a9813979b62e12cbf21be56e8add802f8a4f4cf97 and independently reproduced gates audit1-gates.stdout SHA-256 fb74b88da208e22013e5c5f13b6dc065ec83a7c9f6b9a4735485b91a8431654a. Corrective receipt P1/build/ep4/routing-probe.txt SHA-256 b363af443687a18e1a82c968a2ff5585b0c7602eda37c2de64b11ce113c14884. Separate full re-audit on new documentation-only tip required before a private hub push; no Step 2 completion claim.
+
+## P1E5 · remaining Step 2 build
+
+2026-12-22T21:44:35Z · Fresh current-session orchestrator boot at private pushed 432d9c29edaa8124a3ed522a71bc8268b6d0e24e; immutable kit matched. Six exact prior task subjects verified; DAG permits disjoint 7/8, independent clones, then 9. Reviewed human-gate content: read-only exercise, self-owned loopback, fixed Stellar Testnet GETs; no human or publication action. All read-only stack blocks PASS; 2026-12-22T21:44:35Z P1E5 PRE-DISPATCH harness: CODEX_THREAD_ID present, CLAUDECODE absent, CLAUDE_CODE_EFFORT_LEVEL absent, CLAUDE_CODE_SUBAGENT_MODEL_FORCE absent, CLAUDE_CODE_SUBAGENT_MODEL absent; values not inspected or printed. Project-only .codex/config.toml and .codex/agents/*.toml count 0. No global settings. Native model+reasoning_effort per-spawn knobs; model list supports gpt-6.2-astra/xhigh. All-three-tier override one distinct model. Fresh harmless native probe requested gpt-6.2-astra/xhigh, returned exactly “unavailable”. Configured, not effective; routing: inherit / DEGRADED, nonblocking.
+
