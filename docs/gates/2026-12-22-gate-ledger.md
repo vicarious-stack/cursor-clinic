@@ -1,0 +1,16 @@
+# Cursor Clinic — campaign gate ledger
+
+Preflight, 2026-12-22 UTC. Locked contract fields 5, 7 and 10–14; inspected all nine plan blocks and the nine manifest flags. No task deploys, signs, requests a key or moves funds. Three fixed read-only Testnet GETs are not transactions. Preflight complete; nothing on day 1 needs an external action or secret. No gate below was executed as an outward action.
+
+| Gate | Tier and reason | Pass | Exact tool plan | Human moment | Risk note | Status |
+|---|---|---|---|---|---|---|
+| 1. Fresh burner wallet | A in a consented wallet flow; not required | preflight | None: do not create one. | — | Unneeded key custody. | declined (not required) |
+| 2. Wallet extension | B: no granted native extension control | preflight | None: application performs no signing. | None for this build; do not install it. | Unneeded browser access. | declined (not required) |
+| 3. Faucet | A in consented funded Testnet flow; not required | preflight | None: do not claim. | — | Irrelevant public account trace. | declined (not required) |
+| 4. Provider/signup/API key | B: no inbox or signup grant needed here | preflight | None: public Horizon GETs need no key, account or inbox. | None for this build; do not sign up. | Unneeded identity, terms and secrets exposure. | declined (not required) |
+| 5. Deploy/sign/fund | A only inside an enumerated burner/Testnet flow; none in plan | closing | None: local server only, no deploy command, wallet or real funds. | — | Out-of-scope transaction. | declined (not applicable) |
+| 6. Private release to public source | B: release-scope/rights unresolved | closing | Hub only: review full reachable Git history and third-party/portfolio material before any scope change; verify account via gh and, only after clearance, verify anonymous source access. Never rewrite history or remove existing material to evade review. | Owner must settle public disclosure and license rights for the whole intended history, or select a separately authorized clean distribution. | Tip-only deletion still exposes prior revisions. No current public URL. | blocked |
+| 7. Fill DoraHacks entry | B: no bound, verified entrant identity | closing | Verify the eligible entrant and applicable rules; use the draft only after green runtime evidence, a usable public source and a verified demo URL; do not enter credentials or fill now. | Entrant personally establishes identity, verifies provenance and rights, and reviews exact field values. | A third-party Testnet source is not entrant-created evidence; no attestation or eligibility inference. | blocked |
+| 8. Submit entry (separate gate) | B: unbound entrant account | closing | Authorized eligible entrant reviews final form, submits manually and verifies a confirmation; no click, sign-in or external communication now. | Final review and authorized submission once the previous checks pass. | Irreversible disclosure; deadline December 29, 2026 at 20:00 UTC. | blocked |
+
+Recommended order: no preflight external actions. Build and independently verify captured/browser/live behavior. Demo Studio, separately, handles script, capture, QC and any scoped release asset. Next review full-history disclosure and license, then the two distinct portal gates. No .env or secret was created for any campaign gate; the nonsecret throwaway capability probe was removed.

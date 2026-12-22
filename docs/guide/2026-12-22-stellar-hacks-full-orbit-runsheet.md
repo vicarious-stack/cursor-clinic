@@ -17,10 +17,10 @@ One open pool. Developer tooling / operations hint, sponsor depth Stellar core. 
 
 ## Step status
 0a: done by pack reuse, docs/resources/2026-12-16-stellar-hacks-full-orbit/INDEX.md plus event/tracks/sponsor docs. Within 7 days of pack date. Original pack is preserved as supplied, not presented as fresh extraction. Platform live count is current in hub, pack counts historical.
-0: complete. The independently approved/re-audited brief was pushed and renamed privately on the exact hub-verified canonical tip; the framing report and architect kickoff were released. Step 1: all local artifacts and six mechanical checks complete; first independent pre-push audit found three deviations, all locally corrected; fresh exact-tip re-audit passed on 6a4d6e73. Canonical private push and remote tip confirmation remain pending. Steps 2, 2.5 and 3: pending. No product or submission claimed.
+0: complete. The independently approved/re-audited brief was pushed and renamed privately on the exact hub-verified canonical tip; the framing report and architect kickoff were released. Step 1: all local artifacts and six mechanical checks complete; first independent pre-push audit found three deviations, all locally corrected; fresh exact-tip re-audit passed on 6a4d6e73. Hub verified canonical private main 9ecc36a415d5817fde2d3f55d1bbc4c9f23933cb at 21:09 UTC. Step 1 complete. Step 2 preflight completed locally; implementation and steps 2.5/3 closing pending. No product or submission claimed.
 
 ## Next action
-The fresh independent pre-push re-audit passed the corrected artifacts. With this runsheet-only receipt verified, the hub alone fast-forwards private canonical main, verifies the exact main/visibility, then releases Step 2 with its stack re-probe and gate-concierge preflight. Build, media, publication and submission remain unverified. The current event portal login remains unavailable.
+Push and verify the private preflight ledger, then dispatch ready Task 1 under the orchestrator. The three fixed read-only GETs and all tasks require no secrets. No submission or publication until separate gates.
 
 ## Open blockers
 DoraHacks login absent at intake. No automatic submission; later manual account/eligible entry required. No cloud native/extension access established.
@@ -53,6 +53,8 @@ KIT-SILENT: one open pool means no formal second track; hint is a build area onl
 DoraHacks submission: no account identity bound. Use a verified eligible account manually; never infer from the GitHub login.
 
 ## Timing
+
+2026-12-22 21:09–21:11 UTC: isolated verified architecture boot, all locked source files read, nine-task/21-edge DAG rechecked; preflight and stack checks below. No external account, key, transaction or GitHub action by this lead.
 - 20:26–20:27 UTC: Step 0 re-audit passed. Hub verified and pushed the audited bundle, renamed the event repo to cursor-clinic, updated its description and verified PRIVATE visibility and remote main 0482089c4122aa81a5a829b0f3425199fff2ab8f; no force push. Step 0 closed.
 - 20:28 UTC: fresh Step 1 lead rechecked kit, canonical bundle/receipt, clean main, git/identity/ignore rules and Step 1 card rows 1–4. No wallet or privileged account accessed. Stage 1 began with the architect producer on a distinct scratch clone.
 2026-12-22 19:54:15 UTC: P1 clock/boot started; fixed deadline 22:54:15 UTC. 19:55 UTC: local contract, imported pack, bootstrap bundle handed to hub; waiting for private remote receipt. 2026-12-22T19:56:38Z: local campaign tollgate checks complete; waiting is counted.
@@ -199,3 +201,52 @@ External campaign handoff evidence receipts (hub storage, not additional project
 - 4a55f97238b7ff7f8d726ecf4fa4c6c0dd9b4ca63f03ffeae5e40bd0f3a5a2cb  audit-fix1-regeneration.txt
 - a62aed2114b54cff2f6b1ebfbfee1ce123485e768d5c6b6b1fcab9184b76be89  lead-audit-fix1-validation.txt
 - 39323de4fb2a274569951ba4749cd93b7720b321e865efb92ed064b5b41c0f1c  audit-2.md
+
+### Step 2 / gate-concierge preflight receipts
+
+- `b7c4db7ed2076b9d8cfd88803c926298cb6429aec07854a41fd93db3d58cfba3  README.md`
+- `56b76d354963c7792e246a668f6002f5f534c352686f58730471c5508a27660a  references/roles.md`
+- `5a37677d693187220dae5d1e85f11002572e54c135b026800250b12784c93521  references/conventions.md`
+- `3bb0da2a5407724ea97a13122e53c2a9099f8d849dd1e14905c419da7392750d  references/repo-bootstrap.md`
+- `b8dfadd32572b7e5174c187064f9855304220f8813e62b71a38ca6c3028ea5ad  references/campaign-contract.md`
+- `fa98367a3acac5eae7fbdf3304482327a4b9161e15b10a085dd75d6524700f21  references/tollgate.md`
+- `7dc8b2da37ddfbcf7cafc88a426d25470e27bc2ae3bb657a7d2a1c7517820a91  references/task-contract.md`
+- `182a5ed58f12d4216972861461afb886c73da694365be65d30b6751e1522ff2c  references/model-routing.md`
+- `afd81ab910cd86e0d828ce565f8ded6c678a512f383fcf2682dddbaa71e5dee5  references/readme-schemas.md`
+- `5a1fb952de6228aad9d3361e103845c23f641088cae0e699f048619534abdac0  guide/SKILL.md`
+- `257b91f891ca7085d780b3f52d55c6f7d331315e40b0504c7b353ac55616f022  autopilot/SKILL.md`
+- `33dfe6db6f4e847d347377847a4584bc7457a434f2401dfef3abdb7c2f5bbc83  orchestrator/SKILL.md`
+- `2e659e3f400b082d2710186728d1c0f44270bc0c06e2f1ed3f2d4803ca9bd01d  executor/SKILL.md`
+- `79329473572911321a792738c24549657e6131ccbc38c649288c99572dc21b53  gate-concierge/SKILL.md`
+- `cb45abb37fa81e9b1cab0ef3ab84f5d4a1061a498d1e2916f6160d594497c4f6  mastermind/SKILL.md`
+- `4555d66c3100434ed68ae042ecce8c074973185ad5654fe4b9a8327eaaf9f6f1  demo-studio/SKILL.md`
+- `ca4b8ce8c3369aa37d77a37e672088254191e4002b17ae4a7638b55e749621dc  prompts/INVOKE_ORCHESTRATOR.md`
+- `f563fe1aada2ec28ec4f5fe56937b857e475659bfe9ae5d776506c05131e26cf  prompts/INVOKE_GATE_CONCIERGE.md`
+- `144f3068a8b63ac4981688efad7ee77d6f10d2288da5bb0446f21c92a001679c  prompts/INVOKE_DEMO_STUDIO.md`
+- `2d6b2e55134a9c8dd7a0c06597831635afdf1e7fb9930e3da9930e8d7121c090  references/faucets/README.md`
+
+#### Verbatim ordered skill headings
+
+gate-concierge:
+- ## What this is
+- ## Where you sit
+- ## Two passes, one ledger
+- ## Stage 1 — Inventory every gate
+- ## Stage 2 — Classify each gate into a tier
+- ## Stage 3 — Write and present the gate ledger, then STOP
+- ## Stage 4 — Execute a consented gate, verify, record
+- ## Hard boundaries
+- ## When NOT to use this skill
+
+orchestrator:
+- ## What this is
+- ## Boot (before any task)
+- ## The build loop
+- ## When a task fails (you are the mastermind now)
+- ## Mid-build regeneration
+- ## When the build is green (the hand-off you owe the user)
+- ## Parallelism (optional)
+- ## What you do NOT need in this mode
+- ## Boundaries
+
+State: concierge Stage 1 inventory → nine ungated manifest tasks plus implicit needs; Stage 2 tiers and passes → ledger; Stage 3 ledger prepared and committed; Stage 4 not triggered (no required day-one gates). Orchestrator boot → DAG and stack receipts. Build loop, green handoff, UI checks not yet done. Requested lead model gpt-6.2-astra/xhigh; effective service-side ID unverifiable. Existing Routing row 18 degraded; first task fast/low, requested campaign binding; top seats follow kit routing where supported, otherwise reported inherit. Worker isolation via own bundle clone, with lead verifying staged changes; executor does not author the final lead commit.
