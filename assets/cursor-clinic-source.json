@@ -1,0 +1,162 @@
+{
+  "note": "Three ordinary read-only Horizon Testnet GETs; real operation records. The checkpoint policies and duplicate delivery are a hypothetical local comparison, not an observed production failure or implemented app.",
+  "initial": {
+    "url": "https://horizon-testnet.stellar.org/ledgers/6389159/operations?cursor=&include_failed=true&limit=8&order=asc",
+    "records": [
+      {
+        "id": "27441228953948161",
+        "paging_token": "27441228953948161",
+        "type": "create_account",
+        "transaction_hash": "74d71e5b64495894134ecbe75d1b6ea0ba67e2a5f85e9cc72ac61a4147e4c09d"
+      },
+      {
+        "id": "27441228953952257",
+        "paging_token": "27441228953952257",
+        "type": "payment",
+        "transaction_hash": "f12a6673502e1c997684b672489ef7593eddfd2c22a8b29f53446aeffb81234a"
+      },
+      {
+        "id": "27441228953956353",
+        "paging_token": "27441228953956353",
+        "type": "payment",
+        "transaction_hash": "9b71041103dca5b0d66144dd6f501a23dd8aeac865f37a904e78dcbe1b2942b5"
+      },
+      {
+        "id": "27441228953956354",
+        "paging_token": "27441228953956354",
+        "type": "payment",
+        "transaction_hash": "9b71041103dca5b0d66144dd6f501a23dd8aeac865f37a904e78dcbe1b2942b5"
+      },
+      {
+        "id": "27441228953960449",
+        "paging_token": "27441228953960449",
+        "type": "payment",
+        "transaction_hash": "51aed0458ec93ba15ef15bc6058080f1f887befaccc50761efc40b1813d75ccd"
+      },
+      {
+        "id": "27441228953964545",
+        "paging_token": "27441228953964545",
+        "type": "create_account",
+        "transaction_hash": "a394647538e61a3e7eb8641e91c20bcea450a0adbcfcba4cb461062dd51bb7fe"
+      },
+      {
+        "id": "27441228953968641",
+        "paging_token": "27441228953968641",
+        "type": "create_account",
+        "transaction_hash": "02fa06669e2ea37950a18d6fd73e0c53236de5930c68702142600949c8f98013"
+      },
+      {
+        "id": "27441228953972737",
+        "paging_token": "27441228953972737",
+        "type": "create_account",
+        "transaction_hash": "dd4c6aadef7205700c277ffb8b5e1288de56ad415fa2641646d0762d56055947"
+      }
+    ]
+  },
+  "older_checkpoint": {
+    "url": "https://horizon-testnet.stellar.org/ledgers/6389159/operations?cursor=27441228953952257&include_failed=true&limit=8&order=asc",
+    "records": [
+      {
+        "id": "27441228953956353",
+        "paging_token": "27441228953956353",
+        "type": "payment",
+        "transaction_hash": "9b71041103dca5b0d66144dd6f501a23dd8aeac865f37a904e78dcbe1b2942b5"
+      },
+      {
+        "id": "27441228953956354",
+        "paging_token": "27441228953956354",
+        "type": "payment",
+        "transaction_hash": "9b71041103dca5b0d66144dd6f501a23dd8aeac865f37a904e78dcbe1b2942b5"
+      },
+      {
+        "id": "27441228953960449",
+        "paging_token": "27441228953960449",
+        "type": "payment",
+        "transaction_hash": "51aed0458ec93ba15ef15bc6058080f1f887befaccc50761efc40b1813d75ccd"
+      },
+      {
+        "id": "27441228953964545",
+        "paging_token": "27441228953964545",
+        "type": "create_account",
+        "transaction_hash": "a394647538e61a3e7eb8641e91c20bcea450a0adbcfcba4cb461062dd51bb7fe"
+      },
+      {
+        "id": "27441228953968641",
+        "paging_token": "27441228953968641",
+        "type": "create_account",
+        "transaction_hash": "02fa06669e2ea37950a18d6fd73e0c53236de5930c68702142600949c8f98013"
+      },
+      {
+        "id": "27441228953972737",
+        "paging_token": "27441228953972737",
+        "type": "create_account",
+        "transaction_hash": "dd4c6aadef7205700c277ffb8b5e1288de56ad415fa2641646d0762d56055947"
+      },
+      {
+        "id": "27441228953976833",
+        "paging_token": "27441228953976833",
+        "type": "account_merge",
+        "transaction_hash": "25c95b872737a8a45fe914f0205f2a7211f0b4886c6763094ce515af0cdbfac9"
+      },
+      {
+        "id": "27441228953980929",
+        "paging_token": "27441228953980929",
+        "type": "change_trust",
+        "transaction_hash": "06910fdea63cb582a32b9c6f9de9c4e458cad740d23e9ee7e697b01dd6ec38b1"
+      }
+    ]
+  },
+  "last_completed_checkpoint": {
+    "url": "https://horizon-testnet.stellar.org/ledgers/6389159/operations?cursor=27441228953956353&include_failed=true&limit=8&order=asc",
+    "records": [
+      {
+        "id": "27441228953956354",
+        "paging_token": "27441228953956354",
+        "type": "payment",
+        "transaction_hash": "9b71041103dca5b0d66144dd6f501a23dd8aeac865f37a904e78dcbe1b2942b5"
+      },
+      {
+        "id": "27441228953960449",
+        "paging_token": "27441228953960449",
+        "type": "payment",
+        "transaction_hash": "51aed0458ec93ba15ef15bc6058080f1f887befaccc50761efc40b1813d75ccd"
+      },
+      {
+        "id": "27441228953964545",
+        "paging_token": "27441228953964545",
+        "type": "create_account",
+        "transaction_hash": "a394647538e61a3e7eb8641e91c20bcea450a0adbcfcba4cb461062dd51bb7fe"
+      },
+      {
+        "id": "27441228953968641",
+        "paging_token": "27441228953968641",
+        "type": "create_account",
+        "transaction_hash": "02fa06669e2ea37950a18d6fd73e0c53236de5930c68702142600949c8f98013"
+      },
+      {
+        "id": "27441228953972737",
+        "paging_token": "27441228953972737",
+        "type": "create_account",
+        "transaction_hash": "dd4c6aadef7205700c277ffb8b5e1288de56ad415fa2641646d0762d56055947"
+      },
+      {
+        "id": "27441228953976833",
+        "paging_token": "27441228953976833",
+        "type": "account_merge",
+        "transaction_hash": "25c95b872737a8a45fe914f0205f2a7211f0b4886c6763094ce515af0cdbfac9"
+      },
+      {
+        "id": "27441228953980929",
+        "paging_token": "27441228953980929",
+        "type": "change_trust",
+        "transaction_hash": "06910fdea63cb582a32b9c6f9de9c4e458cad740d23e9ee7e697b01dd6ec38b1"
+      },
+      {
+        "id": "27441228953980930",
+        "paging_token": "27441228953980930",
+        "type": "change_trust",
+        "transaction_hash": "06910fdea63cb582a32b9c6f9de9c4e458cad740d23e9ee7e697b01dd6ec38b1"
+      }
+    ]
+  }
+}
