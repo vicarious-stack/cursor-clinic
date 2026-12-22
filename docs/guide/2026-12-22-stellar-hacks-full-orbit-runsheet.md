@@ -56,6 +56,7 @@ KIT-SILENT: one open pool means no formal second track; hint is a build area onl
 DoraHacks submission: no account identity bound. Use a verified eligible account manually; never infer from the GitHub login.
 
 ## Timing
+- Task 1 timing clarification: after the worker green at 21:21:09 UTC and before the independent gate completed, the lead resumed across a runtime interruption, verified the same cloud-only checkout, reread the pinned sources and continued from the saved result. This wait remains included in the Task 1 interval; exact recovery-only time was not timestamped separately. No redispatch, duplicate preflight, clock reset or product edit. Later Tasks 3/4 overlap; their durations are not additive.
 - P1E4 six-task checkpoint prepared after 21:31:12 UTC on 2026-12-22; worker/lead waits and all task start/end times below. Fresh independent exact-tip audit follows. Its final verdict, waiting interval and overall episode end are timestamped externally in P1/build/ep4/RETURN.md and audit.md so the verified Git tree will not be mutated after that audit. Historical states below are not current build claims.
 - P1E4 Task 6: 21:29:03–21:31:12 UTC (packet to lead-confirmed main gate), worker red 21:29:54 / green 21:30:23; includes worker, pinned dependency restore, dual lead verification and review. No task redispatch.
 - P1E4 Task 5: 21:27:19–21:29:03 UTC (packet to lead-confirmed main gate), worker red 21:28:01 / green 21:28:18; includes worker, pinned dependency restore, dual lead verification and review. No task redispatch.
