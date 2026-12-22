@@ -1362,11 +1362,11 @@
       Expected: FAIL — MODULE_NOT_FOUND for scripts/live-proof.mjs.
 
 - [ ] **Step 2: Create `scripts/live-proof.mjs`**
-      Upstream: `npm run build -> dist/`, `createClinicServer(options?: { request?: typeof fetch }): Server`. Use the actual built server with no injected fetch; local evidence requests use Node HTTP directly so a host's optional native env proxy setting applies to Horizon, not this local reader.
+      Upstream: `npm run build -> dist/`, `createClinicServer(options?: { request?: typeof fetch }): Server`. Use the actual built server with no injected fetch; local evidence requests use a dedicated non-global direct Node HTTP agent for the fixed bound loopback address. Host-managed optional env proxy support remains available to the upstream Horizon fetches, not to this reader.
       ```js
       import assert from "node:assert/strict";
       import { once } from "node:events";
-      import { get } from "node:http";
+      import { Agent, get } from "node:http";
       import { createClinicServer } from "../dist/src/server.js";
 
       const server = createClinicServer();
@@ -1375,10 +1375,11 @@
       await ready;
       const address = server.address();
       assert.ok(address && typeof address === "object");
+      const directAgent = new Agent({ keepAlive: false, proxyEnv: {} });
 
       function page(path) {
         return new Promise((resolve, reject) => {
-          const request = get({ hostname: "127.0.0.1", port: address.port, path }, (response) => {
+          const request = get({ hostname: "127.0.0.1", port: address.port, path, agent: directAgent }, (response) => {
             let html = "";
             response.setEncoding("utf8");
             response.on("data", (chunk) => { html += chunk; });
@@ -1418,6 +1419,7 @@
         }
         console.log("PASS live-attempt receipt");
       } finally {
+        directAgent.destroy();
         await new Promise((resolve) => server.close(resolve));
       }
       ```
