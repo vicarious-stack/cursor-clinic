@@ -34,13 +34,13 @@ The pack publishes points out of 100. Working product: S2–S3 and the live chec
 
 | # | item | how to verify | ✓ |
 |---|---|---|---|
-| 1 | App running — from the project root: npm ci, npm run build; for this isolated take use the unmodified server export on port 4186. | http://127.0.0.1:4186/ must return 200. Start: node --input-type=module -e "import {createClinicServer} from './dist/src/server.js';createClinicServer().listen(4186,'127.0.0.1');" (honor host proxy for live public GETs). |  |
-| 2 | Demo data — the fixed eight-row capture for Testnet ledger 6389159. | Compare both saved cursor strings, first returned IDs and same transaction from the built page; separately attempt live. |  |
-| 3 | Wallet state — N/A: reader has no wallet or signer. | No extension, burner, funds or chain write. |  |
-| 4 | Browser hygiene — fresh headless 1360×765 context and no login. | Check projected viewport and that no storage-state or user profile is present. |  |
-| 5 | Desktop hygiene — headless tab only. | N/A for monitor arrangement or notifications. No native windows, source checkout, terminal or private tabs shown. |  |
-| 6 | Capture toolchain — see current session card. | docs/tollgate/2026-12-22-tollgate.md; row 20 must pass in the scaffolded recording project. |  |
-| 7 | Assets — restrained title and private repo outro; no logo or music. | Kit showCard title and outro; QR points to the private project repo, explicitly marked private, not a public deployment. |  |
+| 1 | App running — from the project root: npm ci, npm run build; for this isolated take use the unmodified server export on port 4186. | http://127.0.0.1:4186/ must return 200. Start: node --input-type=module -e "import {createClinicServer} from './dist/src/server.js';createClinicServer().listen(4186,'127.0.0.1');" (honor host proxy for live public GETs). | ✓ |
+| 2 | Demo data — the fixed eight-row capture for Testnet ledger 6389159. | Compare both saved cursor strings, first returned IDs and same transaction from the built page; separately attempt live. | ✓ |
+| 3 | Wallet state — N/A: reader has no wallet or signer. | No extension, burner, funds or chain write. | ✓ |
+| 4 | Browser hygiene — fresh headless 1360×765 context and no login. | Check projected viewport and that no storage-state or user profile is present. | ✓ |
+| 5 | Desktop hygiene — headless tab only. | N/A for monitor arrangement or notifications. No native windows, source checkout, terminal or private tabs shown. | ✓ |
+| 6 | Capture toolchain — see current session card. | docs/tollgate/2026-12-22-tollgate.md; row 20 must pass in the scaffolded recording project. | ✓ |
+| 7 | Assets — restrained title and private repo outro; no logo or music. | Kit showCard title and outro; QR points to the private project repo, explicitly marked private, not a public deployment. | ✓ |
 
 ## 3 — Shot list
 
@@ -151,3 +151,5 @@ Export: 1080p h264, exports/demo-final.mp4. Mechanics: references/demo-stack.md.
 | date | event | by |
 |---|---|---|
 | 2026-12-22 | scripted | demo-studio |
+| 2026-12-22 22:04 UTC | approved | independent scriptreview; exact signed call sheet e2ffe520857702ecbcf6dd8707cf3199be1a0c38f9bb08abde947092ba4cc5b9 |
+| 2026-12-22T22:05:36Z | pre-flight verified | demo lead; 7/7; exact browser and encoder verified |

@@ -67,6 +67,7 @@ KIT-SILENT: one open pool means no formal second track; hint is a build area onl
 DoraHacks submission: no account identity bound. Use a verified eligible account manually; never infer from the GitHub login.
 
 ## Timing
+- E6: independent whole call-sheet approval at 22:04:17 UTC, signed receipt d96d6c8aeb7da45fb9925bf46f6ceded43cf7056a830ccbec7bc0fa351634d38. Only then initialized recording project with stock kit, installed exact browser deps and generated the plan. 2026-12-22T22:05:36Z seven-row preflight / row 20 passed; starting measured real-browser production.
 - E6 21:58 UTC handoff; by 22:00 verified private tip/bundle, extracted original kit, re-read controls and ran headless-stack card before scripting. 22:00–22:02 local dependency freshness, cursor proof on alternate loopback and Stage 1 script/estimate. Model/tools provisioned only; no production, take or narration before sign-off. Original 22:54:15 UTC hard stop unchanged.
 - E5 21:49:48 UTC initial candidate; independent audit reproduced T6/7/8/9 (including 15/15, Chromium 141.0.7390.0, actual LIVE 2567 ms) and flagged D1 at ~21:52 UTC. 21:52:26 staged original T9 on standalone pre-T9 main, exact gate passed, complete prospective diff/literal checked; 2026-12-22T21:52:40Z substantive reacceptance before this runsheet-only corrective commit. Original T9 timestamp below denotes provisional transport acceptance only. No product change, missed gate timing not silently rewritten. New independent exact-tip review required.
 
@@ -458,3 +459,5 @@ b105bb6e7862197c239d2375e0f7383a1ead77e84c2d65d1fe4d439293a7dad7  references/mus
 
 
 Source batons: committed brief, approved written design, event criteria 30/25/25/20, submission draft, locked contract, campaign runsheet, single tollgate/ledger, build receipt and next-demo-boot. Full-loop proof uses the real eight-row example. Stage 1 script and storyboard: docs/demo/2026-12-22-demo-script.md §§0–5,7–8; length estimate 180.0/180 s. Pending independent approval; no capture or speech occurred. Exact filled kickoff is retained privately with the local episode controls.
+
+E6 Stage 1 ✓ exact docs/demo/2026-12-22-demo-script.md / independently approved script SHA e2ffe520857702ecbcf6dd8707cf3199be1a0c38f9bb08abde947092ba4cc5b9, tip a4f9351172276d0b76cdd9af0e1053919e83a679. Stage 2 enter: demo/plan.json generated directly from the approved script and demo/record.mjs contains only actual actions, assertions and standard kit cards. No application code changed. Stage 3 native consent N/A as per demo-studio §3; headless browser only.
