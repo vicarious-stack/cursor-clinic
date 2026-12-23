@@ -30,7 +30,7 @@ caption { text-align: left; font-weight: 750; margin-bottom: .25rem; }
 th, td { border-bottom: 1px solid #d4dee7; text-align: left; vertical-align: top; padding: .35rem; overflow-wrap: anywhere; }
 thead { background: #f0f4f8; }
 th:first-child { width: 32%; }
-td:nth-child(2), th:nth-child(2) { width: 22%; }
+td:nth-child(2), th:nth-child(2) { width: 26%; }
 .sources, .actions { margin: .7rem 0; }
 #comparison { scroll-margin-top: .5rem; }
 @media (max-width: 48rem) {
