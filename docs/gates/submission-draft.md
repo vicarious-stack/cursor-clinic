@@ -13,7 +13,7 @@ Copy these into the DoraHacks form. Nothing has been filled in or submitted on t
 | Contract IDs | None. The app reads classic Stellar operations; use the transaction hashes below. |
 | Stack | Strict TypeScript, Node built-in HTTP and fetch, Horizon Testnet, HTML/CSS |
 | Team | Solo builder with AI assistance. The entrant fills in profile and team fields. |
-| Demo video | None. The event lists it as optional. |
+| Demo video | [Captioned demo video](https://github.com/vicarious-stack/cursor-clinic/releases/tag/demo-walkthrough) |
 
 ## Description
 

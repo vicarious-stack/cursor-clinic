@@ -5,6 +5,8 @@ Replay two saved positions on Stellar Testnet and see which already-handled oper
 
 ![Two resumes side by side, with the repeated row marked](docs/evidence/browser/cursor-clinic-compare.png)
 
+[Watch the demo video](https://github.com/vicarious-stack/cursor-clinic/releases/tag/demo-walkthrough) (2:00, captioned MP4).
+
 ## What it does
 
 A program that reads Stellar operations saves a cursor so it can carry on after a restart. If the save lags behind the work, the next run reads an operation it has already handled.
@@ -65,7 +67,7 @@ npm run verify:testnet
 - The project's records are placeholder Manage Data entries, not real business events.
 - There is no smart contract. The on-chain evidence is ordinary Stellar transactions.
 - It is not a production incident tool or a guarantee about checkpoint ordering or delivery.
-- There is no hosted deployment and no demo video.
+- There is no hosted deployment.
 
 ## Tech stack
 
