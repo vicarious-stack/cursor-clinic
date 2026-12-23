@@ -17,7 +17,7 @@ test("strict build and exact toolchain pins", () => {
   assert.ok(pkg && typeof pkg === "object");
   assert.ok("devDependencies" in pkg);
   assert.deepEqual(pkg.devDependencies, {
-    "@types/node": "22.19.3", typescript: "5.9.3"
+    "@types/node": "22.19.3", "playwright-core": "1.56.1", typescript: "5.9.3"
   });
   assert.equal("dependencies" in pkg, false);
   assert.equal(typeof import.meta.url, "string");

@@ -17,7 +17,7 @@ test("captured does not invoke a network implementation", async () => {
   const capture = await loadReplaySource("captured", () => {
     assert.fail("capture tried a fetch");
   });
-  assert.deepEqual(capture, { mode: "captured", cohort: specimen });
+  assert.deepEqual(capture, { mode: "captured", sample: "project", cohort: specimen });
 });
 
 test("live starts all three fixed GETs with one signal before accepting matching bodies", async () => {
@@ -36,7 +36,7 @@ test("live starts all three fixed GETs with one signal before accepting matching
   assert.deepEqual(seen, expected);
   assert.equal(signals.size, 1);
   for (const release of fulfill) release();
-  assert.deepEqual(await pending, { mode: "live", cohort: specimen });
+  assert.deepEqual(await pending, { mode: "live", sample: "project", cohort: specimen });
 });
 
 test("one HTTP, network, partial or malformed failure returns only the capture", async () => {
@@ -49,7 +49,7 @@ test("one HTTP, network, partial or malformed failure returns only the capture",
   for (const fail of failures) {
     const result = await loadReplaySource("live", async (value) =>
       keyFor(value) === "older_checkpoint" ? fail() : Response.json(fakeBody(keyFor(value))));
-    assert.deepEqual(result, { mode: "captured", cohort: specimen, fallbackReason: "unavailable" });
+    assert.deepEqual(result, { mode: "captured", sample: "project", cohort: specimen, fallbackReason: "unavailable" });
   }
 });
 
@@ -63,7 +63,7 @@ test("a valid mismatch does not wait on another unresolved page", async () => {
     records[0] = { ...records[0], type: "different_typed_operation" };
     return Response.json({ _embedded: { records } });
   });
-  assert.deepEqual(result, { mode: "captured", cohort: specimen, fallbackReason: "sample-mismatch" });
+  assert.deepEqual(result, { mode: "captured", sample: "project", cohort: specimen, fallbackReason: "sample-mismatch" });
 });
 
 test("shared 12-second ceiling includes stalled body reads and aborts the cohort", async (t) => {
@@ -80,7 +80,7 @@ test("shared 12-second ceiling includes stalled body reads and aborts the cohort
   await Promise.resolve();
   assert.equal(settled, false);
   t.mock.timers.tick(1);
-  assert.deepEqual(await pending, { mode: "captured", cohort: specimen, fallbackReason: "unavailable" });
+  assert.deepEqual(await pending, { mode: "captured", sample: "project", cohort: specimen, fallbackReason: "unavailable" });
   assert.equal(signals.size, 1);
   assert.equal([...signals][0].aborted, true);
 });

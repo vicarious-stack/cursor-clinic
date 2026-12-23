@@ -1,7 +1,8 @@
-import { loadCapture, parseHorizonPage, sourceUrl, type Cohort, type Page, type PageKey } from "./sample.js";
+import { loadCapture, parseHorizonPage, sourceUrl, type Cohort, type Page, type PageKey, type SampleId } from "./sample.js";
 
 export type SourceMode = "captured" | "live";
-export type SourceResult = { mode: "captured"; cohort: Cohort; fallbackReason?: "unavailable" | "sample-mismatch" } | { mode: "live"; cohort: Cohort };
+export type SourceResult = { sample: SampleId; cohort: Cohort } &
+  ({ mode: "captured"; fallbackReason?: "unavailable" | "sample-mismatch" } | { mode: "live" });
 const ceilingMs = 12_000;
 class SampleMismatch extends Error {}
 
@@ -34,9 +35,11 @@ function samePage(candidate: Page, saved: Page): boolean {
   });
 }
 
-export async function loadReplaySource(mode: SourceMode, request: typeof fetch = fetch): Promise<SourceResult> {
-  const captured = loadCapture();
-  if (mode === "captured") return { mode, cohort: captured };
+export async function loadReplaySource(
+  mode: SourceMode, request: typeof fetch = fetch, sample: SampleId = "project"
+): Promise<SourceResult> {
+  const captured = loadCapture(sample);
+  if (mode === "captured") return { mode, sample, cohort: captured };
   const controller = new AbortController();
   const end = performance.now() + ceilingMs;
   let timeout: ReturnType<typeof setTimeout> | undefined;
@@ -44,11 +47,11 @@ export async function loadReplaySource(mode: SourceMode, request: typeof fetch =
     timeout = setTimeout(() => reject(new Error("live deadline")), ceilingMs);
   });
   const page = async (key: PageKey): Promise<Page> => {
-    const response = await request(sourceUrl(key), {
+    const response = await request(sourceUrl(key, sample), {
       method: "GET", redirect: "error", credentials: "omit", cache: "no-store", signal: controller.signal
     });
     if (!response.ok) throw new Error("non-success status");
-    const parsed = parseHorizonPage(key, await readJson(response));
+    const parsed = parseHorizonPage(key, await readJson(response), sample);
     if (performance.now() >= end) throw new Error("live deadline");
     if (!samePage(parsed, captured[key])) throw new SampleMismatch();
     return parsed;
@@ -58,9 +61,9 @@ export async function loadReplaySource(mode: SourceMode, request: typeof fetch =
       Promise.all([page("initial"), page("older_checkpoint"), page("last_completed_checkpoint")]),
       deadline
     ]);
-    return { mode: "live", cohort: { initial, older_checkpoint, last_completed_checkpoint } };
+    return { mode: "live", sample, cohort: { initial, older_checkpoint, last_completed_checkpoint } };
   } catch (error) {
-    return { mode: "captured", cohort: captured,
+    return { mode: "captured", sample, cohort: captured,
       fallbackReason: error instanceof SampleMismatch ? "sample-mismatch" : "unavailable" };
   } finally {
     clearTimeout(timeout);

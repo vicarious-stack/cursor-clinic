@@ -1,5 +1,5 @@
 import { deriveReplay, type ReplayBranch } from "./replay.js";
-import { transactionUrl, type Operation } from "./sample.js";
+import { projectAccount, transactionUrl, type Operation, type SampleId } from "./sample.js";
 import type { SourceResult } from "./source.js";
 
 const entities: Record<string, string> = {
@@ -45,6 +45,22 @@ function status(source: SourceResult): string {
     " Showing the complete captured sample.</p>" : "");
 }
 
+function address(sample: SampleId, extra: string): string {
+  const query = [extra, sample === "third-party" ? "sample=third-party" : ""].filter(Boolean).join("&");
+  return query ? "/?" + query : "/";
+}
+
+function sampleNote(sample: SampleId): string {
+  if (sample === "project") {
+    return '<p id="sample-note">These are Manage Data operations this project signed with its own Testnet burner, ' +
+      link("https://stellar.expert/explorer/testnet/account/" + projectAccount, "account " + projectAccount.slice(0, 4) +
+        "…" + projectAccount.slice(-4)) + ". " +
+      link("/?sample=third-party", "View the third-party ledger sample") + "</p>";
+  }
+  return '<p id="sample-note"><strong>Third-party sample.</strong> Other people signed these operations on public ' +
+    "Testnet; this project did not create them. " + link("/", "Back to the project sample") + "</p>";
+}
+
 export function renderPage(source: SourceResult, showReplay: boolean): string {
   const model = deriveReplay(source.cohort);
   const initial = table("Initial window", model.initial.records.map((operation, index) => ({
@@ -60,20 +76,24 @@ export function renderPage(source: SourceResult, showReplay: boolean): string {
     link(model.lastCompleted.page.url, "Last-completed-resume Horizon request") + "</p>" +
     '<div class="branches">' + branch("Older save", model.older, "older") +
     branch("Last-completed save", model.lastCompleted, "last-completed") + "</div>" +
-    '<p class="actions">' + link("/?view=replay&source=live#comparison", "Try live Testnet") +
-    " · " + link("/", "Reset exercise") + "</p></section>" : "";
+    '<p class="actions">' + link(address(source.sample, "view=replay&source=live") + "#comparison", "Try live Testnet") +
+    " · " + link(address(source.sample, ""), "Reset exercise") + "</p></section>" : "";
   return '<!doctype html><html lang="en"><head><meta charset="utf-8">' +
     '<meta name="viewport" content="width=device-width, initial-scale=1">' +
     '<title>Cursor Clinic</title><link rel="stylesheet" href="/clinic.css"></head><body><main>' +
-    '<header><p class="eyebrow">STELLAR TESTNET · LEDGER 6389159</p><h1>Cursor Clinic</h1>' +
+    '<header><p class="eyebrow">STELLAR TESTNET · ' +
+    (source.sample === "project" ? "PROJECT ACCOUNT" : "LEDGER 6389159 · THIRD-PARTY SAMPLE") +
+    '</p><h1>Cursor Clinic</h1>' +
     '<p>See which operation is read again after a simulated restart.</p>' +
-    (showReplay ? "" : status(source)) + "</header>" +
+    sampleNote(source.sample) + (showReplay ? "" : status(source)) + "</header>" +
     '<section aria-labelledby="initial-title"><h2 id="initial-title">Before the restart</h2>' +
     '<p><strong>Simulated reader stopped after row 3.</strong> The operations are from a fixed Testnet sample.</p>' +
     '<dl class="cursors"><div><dt>Older save · after row 2</dt><dd>' + code(model.older.cursor) +
     '</dd></div><div><dt>Last-completed save · after row 3</dt><dd>' + code(model.lastCompleted.cursor) +
     '</dd></div></dl><form method="get" action="/#comparison">' +
-    '<input type="hidden" name="view" value="replay"><button type="submit">Resume both</button></form>' +
+    '<input type="hidden" name="view" value="replay">' +
+    (source.sample === "third-party" ? '<input type="hidden" name="sample" value="third-party">' : "") +
+    '<button type="submit">Resume both</button></form>' +
     initial + "<p>" + initialLink + "</p></section>" + panel +
     "<footer><p>Reader behavior was simulated. These responses are not a full ledger inventory or a reliability guarantee.</p></footer>" +
     "</main></body></html>";

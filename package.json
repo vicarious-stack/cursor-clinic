@@ -3,14 +3,20 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22.12.0" },
+  "engines": {
+    "node": ">=22.12.0"
+  },
   "scripts": {
     "build": "node scripts/build.mjs",
     "start": "node dist/src/start.js",
-    "test": "npm run build && node --test \"dist/tests/*.test.js\""
+    "test": "npm run build && node --test \"dist/tests/*.test.js\"",
+    "test:browser": "npm run build && node scripts/check-browser.mjs",
+    "verify:testnet": "npm run build && node scripts/verify-testnet-proof.mjs"
   },
   "devDependencies": {
     "@types/node": "22.19.3",
+    "playwright-core": "1.56.1",
     "typescript": "5.9.3"
-  }
+  },
+  "license": "MIT"
 }

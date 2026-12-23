@@ -18,3 +18,18 @@ Recommended order: no preflight external actions. Build and independently verify
 ### Demo Studio separate release gate — private local asset (Stage 8 not executed in E6)
 
 Independent delegated WATCH approved this exact rendered file; no upload or release URL is claimed. H.264 1920×1080 / nominal 30 fps, AAC 48 kHz, 182.544 s, 9,081,476 bytes; SHA-256 `2e1ee75cc524c4a76e9639be8b09798541606a02ce5a344ab1b6982efaa5c6e2`. Full local Kokoro af_heart; no music. Gate #6 remains blocked for public distribution, independently of whether the hub can attach this reviewed asset to the private project repository. Only the hub may consider a **private** GitHub Release asset on vicarious-stack/cursor-clinic after fresh matching authenticated identity/PRIVATE visibility, exact SHA verification and existing-release/asset safety checks. Never overwrite an existing release/asset, change visibility, attest ownership or submit. No logged-out verification; the submission-draft demo URL remains TBD. No .env, login state or wallet profile was created.
+
+## Closing pass, 2026-12-23
+
+The owner approved a Testnet burner, project-owned Testnet transactions, an MIT license and publishing the source after tests and a secret scan. These rows supersede the 2026-12-22 statuses above. Acting GitHub identity: `vicarious-stack`.
+
+| Gate | Tool plan | Status |
+| --- | --- | --- |
+| Create a Testnet-only burner | Stellar CLI 30.0.1 `keys generate full-orbit-cursor-clinic --network testnet --secure-store` | Done. Public address `GBQMVZEWML3D2OQMEAQHBBE7RMFA3CEGBC5UUWYFFKKM4WADS55NCULI`; the key stays in the OS credential store. |
+| Fund it | Friendbot through `stellar keys fund` | Done. Funding transaction `b359a7e375d29fd7ba84cb5000074ccf730d87bbbe3c8e24ab10ff3e0ce76ada`. |
+| Create the project sample | `stellar tx new manage-data` with `tx op add`, signed by the burner | Done. Eleven operations in four transactions, listed in [testnet-proof.json](testnet-proof.json). `npm run verify:testnet` passed. |
+| MIT license | `LICENSE` | Done. |
+| Demo video release | `gh release edit demo-video --draft=true` | Done before publishing: the video shows the earlier third-party-only version, so it is kept as a private draft release. |
+| History and content scan | `git log --all -p` searched for keys, tokens, emails and local paths | Done. Only placeholder and noreply author addresses; no secrets or personal data found. |
+| Make the source public | `gh repo edit --visibility public`, then an anonymous clone | Approved; run after this commit. |
+| Fill and submit the DoraHacks entry | Entrant's own browser with [submission-draft.md](submission-draft.md) | Open. Owner only: sign-in, form and Submit. |

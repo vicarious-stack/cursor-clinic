@@ -4,7 +4,7 @@ import { deriveReplay } from "../src/replay.js";
 import { loadCapture, type Cohort } from "../src/sample.js";
 
 test("the one repeated handled operation is row three and all rows survive", () => {
-  const cohort = loadCapture();
+  const cohort = loadCapture("third-party");
   const view = deriveReplay(cohort);
   assert.equal(view.stopAfter, 3);
   assert.equal(view.older.cursor, "27441228953952257");
@@ -25,8 +25,16 @@ test("the one repeated handled operation is row three and all rows survive", () 
     view.lastCompleted.rows[0].operation.transaction_hash);
 });
 
+test("the project sample repeats exactly the third record after an older save", () => {
+  const view = deriveReplay(loadCapture());
+  assert.deepEqual(view.older.rows.filter(({ repeated }) => repeated).map(({ operation }) => operation.id),
+    ["27501182402437121"]);
+  assert.equal(view.lastCompleted.firstId, "27501182402437122");
+  assert.equal(view.lastCompleted.rows.some(({ repeated }) => repeated), false);
+});
+
 test("classification uses exact IDs, not coerced numbers, cursors, hashes or branch overlap", () => {
-  const c = loadCapture();
+  const c = loadCapture("third-party");
   const handled = { ...c.initial.records[2], id: "9007199254740992", paging_token: "123" };
   const other = { ...handled, id: "9007199254740993", paging_token: "124" };
   const synthetic: Cohort = {

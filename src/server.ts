@@ -1,5 +1,6 @@
 import { readFile } from "node:fs/promises";
 import { createServer, type IncomingMessage, type Server, type ServerResponse } from "node:http";
+import type { SampleId } from "./sample.js";
 import { loadReplaySource, type SourceMode } from "./source.js";
 import { renderPage } from "./view.js";
 
@@ -30,16 +31,18 @@ async function handle(req: IncomingMessage, res: ServerResponse, request?: typeo
     if (query.size) return send(res, 400, "Unsupported stylesheet query.");
     return send(res, 200, await readFile(css, "utf8"), "text/css");
   }
-  let compare = false;
-  let mode: SourceMode = "captured";
-  if (query.size) {
-    if (query.size === 1 && query.get("view") === "replay") compare = true;
-    else if (query.size === 2 && query.get("view") === "replay" && query.get("source") === "live") {
-      compare = true;
-      mode = "live";
-    } else return send(res, 400, "Unsupported comparison parameters.");
+  // Only these exact parameters exist: view=replay, source=live (needs view), sample=third-party.
+  const allowed = new Map([["view", "replay"], ["source", "live"], ["sample", "third-party"]]);
+  const keys = [...query.keys()];
+  if (new Set(keys).size !== keys.length ||
+      keys.some((key) => allowed.get(key) !== query.get(key)) ||
+      (query.has("source") && !query.has("view"))) {
+    return send(res, 400, "Unsupported comparison parameters.");
   }
-  const source = await loadReplaySource(mode, request);
+  const compare = query.has("view");
+  const mode: SourceMode = query.has("source") ? "live" : "captured";
+  const sample: SampleId = query.has("sample") ? "third-party" : "project";
+  const source = await loadReplaySource(mode, request, sample);
   send(res, 200, renderPage(source, compare), "text/html");
 }
 

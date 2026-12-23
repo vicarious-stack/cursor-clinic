@@ -38,8 +38,12 @@ test("loopback default and replay are offline; invalid targets cannot fetch", as
     assert.match(start, /Simulated reader stopped after row 3/);
     assert.doesNotMatch(start, /id="comparison"/);
     const compared = await (await next("/?view=replay")).text();
-    assert.match(compared, /27441228953956353/);
-    assert.match(compared, /27441228953956354/);
+    assert.match(compared, /27501182402437121/);
+    assert.match(compared, /27501182402437122/);
+    const other = await (await next("/?view=replay&sample=third-party")).text();
+    assert.match(other, /Third-party sample/);
+    assert.match(other, /27441228953956353/);
+    assert.doesNotMatch(other, /27501182402437121/);
     assert.match(compared, /id="comparison"/);
     const css = await next("/clinic.css");
     assert.match(css.headers.get("content-type") ?? "", /text\/css/);
@@ -47,6 +51,7 @@ test("loopback default and replay are offline; invalid targets cannot fetch", as
     for (const path of [
       "/?view=replay&cursor=1", "/?view=replay&view=replay&source=live",
       "/?source=live", "/?view=replay&source=captured", "/?source=live&view=other",
+      "/?sample=project", "/?sample=third-party&sample=third-party", "/?source=live&sample=third-party",
       "/?view=replay&source=live&endpoint=https%3A%2F%2Fexample.test"
     ]) {
       const res = await next(path);
@@ -104,7 +109,7 @@ test("without a valid capture, the actual HTTP app returns no invented results",
       for (const state of ["missing", "invalid"]) {
         if (state === "invalid") {
           await mkdir(join(root, "assets"));
-          await writeFile(join(root, "assets", "cursor-clinic-source.json"), "{}");
+          await writeFile(join(root, "assets", "project-source.json"), "{}");
         }
         const res = await fetch(base + "/?view=replay&source=live");
         assert.equal(res.status, 500);
