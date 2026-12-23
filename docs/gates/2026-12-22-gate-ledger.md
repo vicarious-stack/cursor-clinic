@@ -31,5 +31,5 @@ The owner approved a Testnet burner, project-owned Testnet transactions, an MIT 
 | MIT license | `LICENSE` | Done. |
 | Demo video release | `gh release edit demo-video --draft=true` | Done before publishing: the video shows the earlier third-party-only version, so it is kept as a private draft release. |
 | History and content scan | `git log --all -p` searched for keys, tokens, emails and local paths | Done. Only placeholder and noreply author addresses; no secrets or personal data found. |
-| Make the source public | `gh repo edit --visibility public`, then an anonymous clone | Pending. The build session's permission mode blocked the change; the owner runs it or approves it. |
+| Make the source public | `gh repo edit --visibility public`, then an anonymous clone | Done 2026-12-23. An anonymous clone installed, passed `npm test` and `npm run verify:testnet`, and the repository page loaded signed out. |
 | Fill and submit the DoraHacks entry | Entrant's own browser with [submission-draft.md](submission-draft.md) | Open. Owner only: sign-in, form and Submit. |
